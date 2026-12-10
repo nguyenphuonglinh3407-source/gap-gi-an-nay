@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duyệt Ảnh Món Ăn — MealMate</title>
+  <style>
+    :root {
+      --bg: #FFF6EC;
+      --card: #FFFFFF;
+      --brown: #5B4636;
+      --brown-light: #8A715F;
+      --pink: #FFB6C8;
+      --mint: #B8EBD6;
+      --yellow: #FFE6A7;
+      --red-soft: #FFD6D6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--brown);
+      padding: 1.5rem;
+    }
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+    header {
+      background: var(--card);
+      border: 3px solid var(--brown);
+      border-radius: 20px;
+      padding: 1.25rem 1.5rem;
+      box-shadow: 0 5px 0 var(--brown);
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+    .subtitle {
+      margin: 0.25rem 0 0;
+      font-size: 0.9rem;
+      color: var(--brown-light);
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      align-items: center;
+    }
+    .filter-btn, .export-btn {
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--brown);
+      background: var(--bg);
+      border: 2px solid var(--brown);
+      border-radius: 999px;
+      padding: 0.45rem 0.95rem;
+      cursor: pointer;
+    }
+    .filter-btn.active {
+      background: var(--yellow);
+      box-shadow: 0 3px 0 var(--brown);
+    }
+    .export-btn {
+      background: var(--mint);
+      box-shadow: 0 3px 0 var(--brown);
+    }
+    .export-btn:hover {
+      filter: brightness(0.97);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 1.2rem;
+    }
+    .card {
+      background: var(--card);
+      border: 2.5px solid var(--brown);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 4px 0 var(--brown);
+      display: flex;
+      flex-direction: column;
+    }
+    .card.status-approved { border-color: #2c7a57; }
+    .card.status-rejected { opacity: 0.65; background: #fff5f5; }
+    .img-wrap {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      background: #f5ebe0;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 2px solid var(--brown);
+    }
+    .img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .type-pill {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1.5px solid var(--brown);
+      border-radius: 999px;
+      padding: 2px 9px;
+      font-size: 0.72rem;
+      font-weight: 800;
+    }
+    .status-pill {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      border: 1.5px solid var(--brown);
+      border-radius: 999px;
+      padding: 2px 9px;
+      font-size: 0.72rem;
+      font-weight: 800;
+    }
+    .status-pill.approved { background: var(--mint); color: #1d573d; }
+    .status-pill.pending { background: var(--yellow); color: #6e520e; }
+    .status-pill.rejected { background: var(--red-soft); color: #8c2323; }
+    .card-body {
+      padding: 0.9rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      flex: 1;
+    }
+    .card-title {
+      font-weight: 800;
+      font-size: 1rem;
+      margin: 0;
+    }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--brown-light);
+      line-height: 1.35;
+      word-break: break-word;
+    }
+    .meta a {
+      color: #b84411;
+      font-weight: 700;
+    }
+    .actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+      margin-top: auto;
+      padding-top: 0.6rem;
+    }
+    .btn-act {
+      border: 2px solid var(--brown);
+      border-radius: 10px;
+      padding: 0.45rem;
+      font-weight: 800;
+      font-size: 0.85rem;
+      cursor: pointer;
+      background: var(--bg);
+      color: var(--brown);
+    }
+    .btn-approve.selected {
+      background: var(--mint);
+    }
+    .btn-reject.selected {
+      background: var(--red-soft);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>🖼️ Duyệt Ảnh Món Ăn — MealMate</h1>
+        <p class="subtitle" id="stats-text">Đang tải danh sách ảnh...</p>
+      </div>
+      <div class="toolbar">
+        <button type="button" class="filter-btn active" data-filter="all">Tất cả</button>
+        <button type="button" class="filter-btn" data-filter="pending">⏳ Chờ duyệt</button>
+        <button type="button" class="filter-btn" data-filter="approved">✅ Đã duyệt</button>
+        <button type="button" class="filter-btn" data-filter="rejected">❌ Loại bỏ</button>
+        <button type="button" class="export-btn" id="btn-export">📥 Xuất danh sách đã duyệt (JSON)</button>
+      </div>
+    </header>
+
+    <div class="grid" id="review-grid"></div>
+  </div>
+
+  <script type="module">
+    import { DISHES } from '../data/dishes.js';
+
+    const STORAGE_KEY = 'mealmate_image_review_decisions_v1';
+    const gridEl = document.getElementById('review-grid');
+    const statsEl = document.getElementById('stats-text');
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const btnExport = document.getElementById('btn-export');
+
+    let currentFilter = 'all';
+    let items = [];
+    let decisions = {};
+
+    try {
+      decisions = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    } catch {
+      decisions = {};
+    }
+
+    function saveDecisions() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(decisions));
+    }
+
+    function getStatus(item) {
+      if (decisions[item.key]) return decisions[item.key];
+      return item.initialApproved ? 'approved' : 'pending';
+    }
+
+    async function loadAllImages() {
+      let imageGroups = {};
+      try {
+        const res = await fetch('./image-groups.json');
+        if (res.ok) imageGroups = await res.json();
+      } catch (e) {
+        console.warn('Không đọc được image-groups.json:', e);
+      }
+
+      const list = [];
+
+      // 1. Ảnh riêng của từng món trong data/dishes.js
+      for (const d of DISHES) {
+        if (d.image) {
+          list.push({
+            key: `dish:${d.id}`,
+            kind: 'dish',
+            id: d.id,
+            title: `[${d.id}] ${d.name}`,
+            subInfo: `Nhóm: ${d.searchKeyword || '—'} | ${d.vegetarian ? '🌱 Món chay' : '🍖 Món mặn'}`,
+            image: d.image,
+            credit: d.imageCredit || 'Chưa rõ',
+            license: d.imageLicense || 'Chưa rõ',
+            source: d.imageSource || '',
+            initialApproved: d.imageApproved === true
+          });
+        }
+      }
+
+      // 2. Ảnh dùng chung theo nhóm trong scripts/image-groups.json
+      const kwCounts = new Map();
+      for (const d of DISHES) {
+        if (!d.image && d.searchKeyword) {
+          kwCounts.set(d.searchKeyword, (kwCounts.get(d.searchKeyword) || 0) + 1);
+        }
+      }
+
+      for (const [kw, info] of Object.entries(imageGroups)) {
+        if (!info || !info.image) continue;
+        const count = kwCounts.get(kw) || 0;
+        list.push({
+          key: `group:${kw}`,
+          kind: 'group',
+          keyword: kw,
+          title: `Nhóm: "${kw}" (${count} món dùng chung)`,
+          subInfo: `File: ${info.image}`,
+          image: info.image,
+          credit: info.imageCredit || 'Chưa rõ',
+          license: info.imageLicense || 'Chưa rõ',
+          source: info.imageSource || '',
+          initialApproved: info.imageApproved === true,
+          rawGroup: info
+        });
+      }
+
+      items = list;
+      render();
+    }
+
+    function render() {
+      let approvedCount = 0, pendingCount = 0, rejectedCount = 0;
+      items.forEach(it => {
+        const st = getStatus(it);
+        if (st === 'approved') approvedCount++;
+        else if (st === 'rejected') rejectedCount++;
+        else pendingCount++;
+      });
+
+      statsEl.textContent = `Tổng ${items.length} ảnh — ✅ Đã duyệt: ${approvedCount} | ⏳ Chờ duyệt: ${pendingCount} | ❌ Loại bỏ: ${rejectedCount}`;
+
+      const visible = items.filter(it => currentFilter === 'all' || getStatus(it) === currentFilter);
+      gridEl.innerHTML = '';
+
+      for (const it of visible) {
+        const st = getStatus(it);
+        const card = document.createElement('article');
+        card.className = `card status-${st}`;
+
+        const stLabel = st === 'approved' ? '✅ Đã duyệt' : st === 'rejected' ? '❌ Loại bỏ' : '⏳ Chờ duyệt';
+        const typeLabel = it.kind === 'dish' ? 'Ảnh riêng' : 'Ảnh nhóm';
+        const srcLink = it.source ? ` • <a href="${it.source}" target="_blank" rel="noopener noreferrer">Link nguồn</a>` : '';
+
+        card.innerHTML = `
+          <div class="img-wrap">
+            <img src="../${it.image}" alt="${it.title}" loading="lazy">
+            <span class="type-pill">${typeLabel}</span>
+            <span class="status-pill ${st}">${stLabel}</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">${it.title}</h3>
+            <div class="meta">${it.subInfo}</div>
+            <div class="meta">Tác giả: <strong>${it.credit}</strong> (${it.license})${srcLink}</div>
+            <div class="actions">
+              <button type="button" class="btn-act btn-approve ${st === 'approved' ? 'selected' : ''}">✅ Duyệt</button>
+              <button type="button" class="btn-act btn-reject ${st === 'rejected' ? 'selected' : ''}">❌ Loại bỏ</button>
+            </div>
+          </div>
+        `;
+
+        card.querySelector('.btn-approve').addEventListener('click', () => {
+          decisions[it.key] = 'approved';
+          saveDecisions();
+          render();
+        });
+
+        card.querySelector('.btn-reject').addEventListener('click', () => {
+          decisions[it.key] = 'rejected';
+          saveDecisions();
+          render();
+        });
+
+        gridEl.appendChild(card);
+      }
+    }
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentFilter = btn.dataset.filter;
+        render();
+      });
+    });
+
+    btnExport.addEventListener('click', () => {
+      const approvedDishes = {};
+      const approvedGroups = {};
+      const rejected = [];
+
+      for (const it of items) {
+        const st = getStatus(it);
+        if (st === 'approved') {
+          if (it.kind === 'dish') {
+            approvedDishes[it.id] = { image: it.image, imageApproved: true };
+          } else {
+            approvedGroups[it.keyword] = { ...it.rawGroup, imageApproved: true };
+          }
+        } else if (st === 'rejected') {
+          rejected.push({ key: it.key, title: it.title, image: it.image });
+        }
+      }
+
+      const payload = {
+        exportedAt: new Date().toISOString(),
+        approvedDishes,
+        approvedGroups,
+        rejected
+      };
+
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'approved-images.json';
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    loadAllImages();
+  </script>
+</body>
+</html>

@@ -262,7 +262,7 @@ function updateDishInSource(sourceText, dishId, fields) {
   }
 
   let block = match[1];
-  block = block.replace(/,\s*\n\s*(?:image|imageAlt|imageCredit|imageSource|imageLicense):\s*'[^']*'/g, '');
+  block = block.replace(/,\s*\n\s*(?:image|imageAlt|imageCredit|imageSource|imageLicense|imageApproved):\s*(?:'[^']*'|true|false)/g, '');
   block = block.replace(/\s+$/g, '');
 
   const extraLines = [
@@ -270,7 +270,8 @@ function updateDishInSource(sourceText, dishId, fields) {
     `    imageAlt: '${escapeJsSingleQuote(fields.imageAlt)}'`,
     `    imageCredit: '${escapeJsSingleQuote(fields.imageCredit)}'`,
     `    imageSource: '${escapeJsSingleQuote(fields.imageSource)}'`,
-    `    imageLicense: '${escapeJsSingleQuote(fields.imageLicense)}'`
+    `    imageLicense: '${escapeJsSingleQuote(fields.imageLicense)}'`,
+    `    imageApproved: false`
   ];
 
   const updatedBlock = `${block},\n${extraLines.join(',\n')}\n  }`;
@@ -451,10 +452,11 @@ async function runGroupFetchMode(batchLimit) {
         imageAlt: `Ảnh minh họa ${kw}`,
         imageCredit: candidate.credit,
         imageSource: candidate.descriptionUrl,
-        imageLicense: candidate.license
+        imageLicense: candidate.license,
+        imageApproved: false
       };
       foundGroups.push({ kw, dishCount, image: relativeImagePath, sizeKB });
-      console.log(`   ✅ Đã tải: ${relativeImagePath} (${sizeKB} KB, q=${quality}) | ${candidate.license} | ${candidate.credit}`);
+      console.log(`   ⏳ Đã tải (chờ duyệt imageApproved=false): ${relativeImagePath} (${sizeKB} KB, q=${quality}) | ${candidate.license} | ${candidate.credit}`);
     } catch (err) {
       console.warn(`   ⚠️ Lỗi tải/nén ảnh: ${err.message}`);
       notFoundGroups.push(kw);

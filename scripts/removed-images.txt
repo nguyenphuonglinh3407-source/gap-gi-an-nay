@@ -1,0 +1,77 @@
+# Danh sách ảnh bị gỡ khỏi hiển thị sau rà soát trực quan (MealMate)
+# Lưu ý: Các file ảnh gốc/WebP trên đĩa vẫn được giữ nguyên, chỉ gỡ liên kết hiển thị.
+
+- Món [b01] "Phở bò tái lăn Hà Nội"
+  + Đường dẫn ảnh: images/dishes/pho-bo.webp
+  + Nguồn: https://commons.wikimedia.org/wiki/File:Pho-Bo.jpg
+  + Lý do gỡ: Ảnh thử nghiệm giả (ô màu hồng trơn, không phải ảnh món ăn thật).
+
+- Món [b02] "Phở gà ta lá chanh thanh ngọt"
+  + Đường dẫn ảnh: images/dishes/b02.webp
+  + Nguồn: (không có)
+  + Lý do gỡ: Ảnh thử nghiệm giả (ô màu xanh bạc hà trơn, không phải ảnh món ăn thật).
+
+- Món [b03] "Phở nấm rơm đậu hũ nước dùng hồi quế chay"
+  + Đường dẫn ảnh: images/dishes/pho-nam-rom-dau-hu-nuoc-dung-hoi-que-chay.webp
+  + Nguồn: https://commons.wikimedia.org/wiki/File:Historic_Centre_of_Rome,_the_Properties_of_the_Holy_See_in_that_City_Enjoying_Extraterritorial_Rights_and_San_Paolo_Fuori_le_Mura-108670.jpg
+  + Lý do gỡ: Ảnh Wikimedia chụp con phố cổ và người đi bộ tại Rome (Historic_Centre_of_Rome...), hoàn toàn không phải món ăn.
+
+- Món [b04] "Bánh mì ốp la hai trứng xíu mại"
+  + Đường dẫn ảnh: images/dishes/banh-mi-op-la-hai-trung-xiu-mai.webp
+  + Nguồn: https://commons.wikimedia.org/wiki/File:Traditional_Viet_Pork_Sausage_B%C3%A1nh_M%C3%AC,_B%C3%A1nh_M%C3%AC_B%C3%A1nh_M%C3%AC_Westfield_Carousel,_2026_(01).jpg
+  + Lý do gỡ: Ảnh Wikimedia chụp bánh mì kẹp chả lụa thịt nguội, không đúng món Bánh mì ốp la hai trứng xíu mại.
+
+- Món [b05] "Bánh mì que cay Hải Phòng"
+  + Đường dẫn ảnh: images/dishes/banh-mi-que-cay-hai-phong.webp
+  + Nguồn: https://commons.wikimedia.org/wiki/File:Traditional_Viet_Pork_Sausage_B%C3%A1nh_M%C3%AC,_B%C3%A1nh_M%C3%AC_B%C3%A1nh_M%C3%AC_Westfield_Carousel,_2026_(01).jpg
+  + Lý do gỡ: Ảnh Wikimedia chụp ổ bánh mì lớn kẹp chả lụa, không đúng món Bánh mì que cay Hải Phòng.
+
+- Món [b06] "Bánh mì bơ sữa nướng giòn rụm"
+  + Đường dẫn ảnh: images/dishes/banh-mi-bo-sua-nuong-gion-rum.webp
+  + Nguồn: https://commons.wikimedia.org/wiki/File:Traditional_Viet_Pork_Sausage_B%C3%A1nh_M%C3%AC,_B%C3%A1nh_M%C3%AC_B%C3%A1nh_M%C3%AC_Westfield_Carousel,_2026_(01).jpg
+  + Lý do gỡ: Ảnh Wikimedia chụp bánh mì mặn kẹp chả lụa thịt nguội, gắn sai cho món Bánh mì bơ sữa nướng chay.
+
+- Món [b08] "Bánh cuốn chay nhân nấm hương củ sắn"
+  + Đường dẫn ảnh: images/dishes/banh-cuon-chay-nhan-nam-huong-cu-san.webp
+  + Nguồn: https://commons.wikimedia.org/wiki/File:B%C3%A1nh_cu%E1%BB%91n_Thanh_Tr%C3%AC.jpg
+  + Lý do gỡ: Ảnh Wikimedia chụp bánh cuốn Thanh Trì ăn kèm chả quế thịt, gắn sai cho món Bánh cuốn chay.
+
+- Món [b14] "Bún riêu chay giò nấm đậu hũ"
+  + Đường dẫn ảnh: images/dishes/bun-rieu-chay-gio-nam-dau-hu.webp
+  + Nguồn: https://commons.wikimedia.org/wiki/File:B%C3%BAn_ri%C3%AAu_%C4%91%E1%BA%B7c_bi%E1%BB%87t.jpg
+  + Lý do gỡ: Ảnh Wikimedia chụp bún riêu mặn (có tôm tươi, sườn heo, chả lụa và lọ mắm tôm), gắn sai cho món Bún riêu chay.
+
+- Món [b18] "Bánh bao xá xíu trứng cút nóng hổi"
+  + Đường dẫn ảnh: images/dishes/banh-bao-xa-xiu-trung-cut-nong-hoi.webp
+  + Nguồn: https://commons.wikimedia.org/wiki/File:B%C3%A1nh_bao_b%C3%A1nh_v%E1%BA%A1c_-_hoi_an_(2024).jpg
+  + Lý do gỡ: Ảnh Wikimedia chụp bánh bao bánh vạc Hội An (bánh bột lọc luộc), không phải bánh bao bột mì hấp nhân xá xíu trứng cút.
+
+- Món [b19] "Bánh bao chay nhân nấm miến mộc nhĩ"
+  + Đường dẫn ảnh: images/dishes/banh-bao-chay-nhan-nam-mien-moc-nhi.webp
+  + Nguồn: https://commons.wikimedia.org/wiki/File:B%C3%A1nh_bao_b%C3%A1nh_v%E1%BA%A1c_-_hoi_an_(2024).jpg
+  + Lý do gỡ: Ảnh Wikimedia chụp bánh bao bánh vạc Hội An nhân tôm thịt mặn, không phải bánh bao hấp chay.
+
+- Món [b20] "Hủ tiếu mì gõ sườn heo trứng cút"
+  + Đường dẫn ảnh: images/dishes/hu-tieu-mi-go-suon-heo-trung-cut.webp
+  + Nguồn: https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_b%C3%B2_kho.jpg
+  + Lý do gỡ: Ảnh Wikimedia chụp tô hủ tiếu bò kho nước sốt nâu đậm và bò nạm, không đúng món Hủ tiếu mì gõ sườn heo trứng cút.
+
+- Món [b21] "Miến lươn giòn xào rau răm cay nồng"
+  + Đường dẫn ảnh: images/dishes/mien-luon-gion-xao-rau-ram-cay-nong.webp
+  + Nguồn: https://commons.wikimedia.org/wiki/File:Mien_luon_Hang_Dieu.JPG
+  + Lý do gỡ: Ảnh Wikimedia chụp tô miến lươn nước (canh), không đúng món Miến lươn giòn xào khô.
+
+- Món [b22] "Bánh mì bơ tỏi xúc xích phô mai"
+  + Đường dẫn ảnh: images/dishes/banh-mi-bo-toi-xuc-xich-pho-mai.webp
+  + Nguồn: https://commons.wikimedia.org/wiki/File:Traditional_Viet_Pork_Sausage_B%C3%A1nh_M%C3%AC,_B%C3%A1nh_M%C3%AC_B%C3%A1nh_M%C3%AC_Westfield_Carousel,_2026_(01).jpg
+  + Lý do gỡ: Ảnh Wikimedia chụp bánh mì chả lụa rau mùi truyền thống, không đúng món Bánh mì bơ tỏi xúc xích phô mai.
+
+- Món [l01] "Cơm tấm sườn bì chả"
+  + Đường dẫn ảnh: images/dishes/l01.webp
+  + Nguồn: https://unsplash.com/photos/com-tam
+  + Lý do gỡ: Ảnh thử nghiệm giả (ô màu vàng bơ trơn, không phải ảnh món ăn thật).
+
+- Nhóm searchKeyword "đậu hũ" (trong scripts/image-groups.json)
+  + Đường dẫn ảnh: images/groups/dau-hu.webp
+  + Nguồn: https://commons.wikimedia.org/wiki/File:Stinky_Tofu_Wuzhen.jpg
+  + Lý do gỡ: Ảnh Wikimedia (Stinky_Tofu_Wuzhen.jpg) là đậu phụ thối Ô Trấn màu xám xịt, không đúng món đậu hũ vàng chiên/sốt cà Việt Nam.

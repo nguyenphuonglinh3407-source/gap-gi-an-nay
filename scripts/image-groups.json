@@ -5,7 +5,9 @@
     "imageCredit": "Ảnh do AI tạo (Gemini)",
     "imageSource": "",
     "imageLicense": "AI Generated",
-    "isAI": true
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
   },
   "bánh mì": {
     "image": "images/groups/banh-mi.webp",
@@ -13,7 +15,9 @@
     "imageCredit": "Ảnh do AI tạo (Gemini)",
     "imageSource": "",
     "imageLicense": "AI Generated",
-    "isAI": true
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
   },
   "hủ tiếu": {
     "image": "images/groups/hu-tieu.webp",
@@ -21,7 +25,9 @@
     "imageCredit": "Ảnh do AI tạo (Gemini)",
     "imageSource": "",
     "imageLicense": "AI Generated",
-    "isAI": true
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
   },
   "cơm chiên": {
     "image": "images/groups/com-chien.webp",
@@ -29,7 +35,9 @@
     "imageCredit": "Ảnh do AI tạo (Gemini)",
     "imageSource": "",
     "imageLicense": "AI Generated",
-    "isAI": true
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
   },
   "cơm niêu": {
     "image": "images/groups/com-nieu.webp",
@@ -37,7 +45,9 @@
     "imageCredit": "Ảnh do AI tạo (Gemini)",
     "imageSource": "",
     "imageLicense": "AI Generated",
-    "isAI": true
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
   },
   "cơm gà": {
     "image": "images/groups/com-ga.webp",
@@ -45,21 +55,18 @@
     "imageCredit": "Ảnh do AI tạo (Gemini)",
     "imageSource": "",
     "imageLicense": "AI Generated",
-    "isAI": true
-  },
-  "đậu hũ": {
-    "image": "images/groups/dau-hu.webp",
-    "imageAlt": "Ảnh minh họa đậu hũ",
-    "imageCredit": "Henrysz",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Stinky_Tofu_Wuzhen.jpg",
-    "imageLicense": "CC BY-SA 4.0"
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
   },
   "bún bò": {
     "image": "images/groups/bun-bo.webp",
     "imageAlt": "Ảnh minh họa bún bò",
     "imageCredit": "Minh28397",
     "imageSource": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_minh28397.jpg",
-    "imageLicense": "CC BY-SA 4.0"
+    "imageLicense": "CC BY-SA 4.0",
+    "imageApproved": true,
+    "isVegetarianImage": false
   },
   "bún cá": {
     "image": "images/groups/bun-ca.webp",
@@ -67,7 +74,9 @@
     "imageCredit": "Ảnh do AI tạo (Gemini)",
     "imageSource": "",
     "imageLicense": "AI Generated",
-    "isAI": true
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
   },
   "bún đậu": {
     "image": "images/groups/bun-dau.webp",
@@ -75,7 +84,9 @@
     "imageCredit": "Ảnh do AI tạo (Gemini)",
     "imageSource": "",
     "imageLicense": "AI Generated",
-    "isAI": true
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
   },
   "bánh bao": {
     "image": "images/groups/banh-bao.webp",
@@ -83,7 +94,9 @@
     "imageCredit": "Ảnh do AI tạo (Gemini)",
     "imageSource": "",
     "imageLicense": "AI Generated",
-    "isAI": true
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
   },
   "cháo": {
     "image": "images/groups/chao.webp",
@@ -91,7 +104,9 @@
     "imageCredit": "Ảnh do AI tạo (Gemini)",
     "imageSource": "",
     "imageLicense": "AI Generated",
-    "isAI": true
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
   },
   "xôi": {
     "image": "images/groups/xoi.webp",
@@ -99,7 +114,9 @@
     "imageCredit": "Ảnh do AI tạo (Gemini)",
     "imageSource": "",
     "imageLicense": "AI Generated",
-    "isAI": true
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
   },
   "trà trái cây": {
     "image": "images/groups/tra-trai-cay.webp",
@@ -107,7 +124,9 @@
     "imageCredit": "Ảnh do AI tạo (Gemini)",
     "imageSource": "",
     "imageLicense": "AI Generated",
-    "isAI": true
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": true
   },
   "bò nướng": {
     "image": "images/groups/bo-nuong.webp",
@@ -115,7 +134,9 @@
     "imageCredit": "Ảnh do AI tạo (Gemini)",
     "imageSource": "",
     "imageLicense": "AI Generated",
-    "isAI": true
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
   },
   "hải sản": {
     "image": "images/groups/hai-san.webp",
@@ -123,15 +144,9 @@
     "imageCredit": "Ảnh do AI tạo (Gemini)",
     "imageSource": "",
     "imageLicense": "AI Generated",
-    "isAI": true
-  },
-  "lẩu thái": {
-    "image": "images/groups/lau-thai.webp",
-    "imageAlt": "Ảnh món lẩu thái (Ảnh do AI tạo)",
-    "imageCredit": "Ảnh do AI tạo (Gemini)",
-    "imageSource": "",
-    "imageLicense": "AI Generated",
-    "isAI": true
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
   },
   "miến": {
     "image": "images/groups/mien.webp",
@@ -139,15 +154,9 @@
     "imageCredit": "Ảnh do AI tạo (Gemini)",
     "imageSource": "",
     "imageLicense": "AI Generated",
-    "isAI": true
-  },
-  "phở": {
-    "image": "images/groups/pho.webp",
-    "imageAlt": "Ảnh món phở (Ảnh do AI tạo)",
-    "imageCredit": "Ảnh do AI tạo (Gemini)",
-    "imageSource": "",
-    "imageLicense": "AI Generated",
-    "isAI": true
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
   },
   "bánh tráng": {
     "image": "images/groups/banh-trang.webp",
@@ -155,7 +164,9 @@
     "imageCredit": "Ảnh do AI tạo (Gemini)",
     "imageSource": "",
     "imageLicense": "AI Generated",
-    "isAI": true
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
   },
   "bún chả": {
     "image": "images/groups/bun-cha.webp",
@@ -163,7 +174,9 @@
     "imageCredit": "Ảnh do AI tạo (Gemini)",
     "imageSource": "",
     "imageLicense": "AI Generated",
-    "isAI": true
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
   },
   "bún mọc": {
     "image": "images/groups/bun-moc.webp",
@@ -171,7 +184,9 @@
     "imageCredit": "Ảnh do AI tạo (Gemini)",
     "imageSource": "",
     "imageLicense": "AI Generated",
-    "isAI": true
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
   },
   "bún riêu": {
     "image": "images/groups/bun-rieu.webp",
@@ -179,6 +194,248 @@
     "imageCredit": "Ảnh do AI tạo (Gemini)",
     "imageSource": "",
     "imageLicense": "AI Generated",
-    "isAI": true
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
+  },
+  "lẩu": {
+    "image": "images/groups/lau-thai.webp",
+    "imageAlt": "Ảnh minh họa nồi lẩu (Ảnh do AI tạo)",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
+  },
+  "đồ chiên": {
+    "image": "images/groups/do-chien.webp",
+    "imageAlt": "Ảnh món đồ chiên (Ảnh do AI tạo)",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
+  },
+  "cà phê": {
+    "image": "images/groups/ca-phe.webp",
+    "imageAlt": "Ảnh món cà phê (Ảnh do AI tạo)",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": true
+  },
+  "nước ép": {
+    "image": "images/groups/nuoc-ep.webp",
+    "imageAlt": "Ảnh món nước ép (Ảnh do AI tạo)",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": true
+  },
+  "mì xào": {
+    "image": "images/groups/mi-xao.webp",
+    "imageAlt": "Ảnh món mì xào (Ảnh do AI tạo)",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
+  },
+  "món nhậu": {
+    "image": "images/groups/mon-nhau.webp",
+    "imageAlt": "Ảnh món món nhậu (Ảnh do AI tạo)",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
+  },
+  "bánh cuốn": {
+    "image": "images/groups/banh-cuon.webp",
+    "imageAlt": "Ảnh món bánh cuốn (Ảnh do AI tạo)",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
+  },
+  "bánh bèo": {
+    "image": "images/groups/banh-beo.webp",
+    "imageAlt": "Ảnh món bánh bèo (Ảnh do AI tạo)",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
+  },
+  "gà nướng": {
+    "image": "images/groups/ga-nuong.webp",
+    "imageAlt": "Ảnh món gà nướng (Ảnh do AI tạo)",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
+  },
+  "rau củ luộc": {
+    "image": "images/groups/rau-cu-luoc.webp",
+    "imageAlt": "Ảnh món rau củ luộc (Ảnh do AI tạo)",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
+  },
+  "bánh canh": {
+    "image": "images/groups/banh-canh.webp",
+    "imageAlt": "Ảnh món bánh canh (Ảnh do AI tạo)",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
+  },
+  "trà sữa": {
+    "image": "images/groups/tra-sua.webp",
+    "imageAlt": "Ảnh món trà sữa (Ảnh do AI tạo)",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": true
+  },
+  "bánh xèo": {
+    "image": "images/groups/banh-xeo.webp",
+    "imageAlt": "Ảnh món bánh xèo (Ảnh do AI tạo)",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
+  },
+  "bắp xào": {
+    "image": "images/groups/bap-xao.webp",
+    "imageAlt": "Ảnh món bắp xào (Ảnh do AI tạo)",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
+  },
+  "sushi": {
+    "image": "images/groups/sushi.webp",
+    "imageAlt": "Ảnh món sushi (Ảnh do AI tạo)",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": true
+  },
+  "phở bò": {
+    "image": "images/groups/pho.webp",
+    "imageAlt": "Ảnh món phở bò (Ảnh do AI tạo)",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "imageApproved": true,
+    "isVegetarianImage": false
+  },
+  "phở chay": {
+    "image": "images/groups/pho-chay.webp",
+    "imageAlt": "Ảnh món phở chay (Ảnh do AI tạo)",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "isVegetarianImage": true,
+    "imageApproved": true
+  },
+  "phở gà": {
+    "image": "images/groups/pho-ga.webp",
+    "imageAlt": "Ảnh món phở gà (Ảnh do AI tạo)",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "isVegetarianImage": false,
+    "imageApproved": true
+  },
+  "món nước chay": {
+    "image": "images/groups/mon-nuoc-chay.webp",
+    "imageAlt": "Ảnh món món nước chay (Ảnh do AI tạo)",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "isVegetarianImage": true,
+    "imageApproved": true
+  },
+  "bánh chay": {
+    "image": "images/groups/banh-chay.webp",
+    "imageAlt": "Ảnh món bánh chay (Ảnh do AI tạo)",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "isVegetarianImage": true,
+    "imageApproved": true
+  },
+  "đậu hũ": {
+    "image": "images/groups/dau-hu.webp",
+    "imageAlt": "Ảnh món đậu hũ (Ảnh do AI tạo)",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "isVegetarianImage": true,
+    "imageApproved": true
+  },
+  "cơm chay": {
+    "image": "images/groups/com-chay.webp",
+    "imageAlt": "Cơm chay thập cẩm với sườn non chay, đậu hũ kho nấm và rau xanh",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "isVegetarianImage": true,
+    "imageApproved": true
+  },
+  "lẩu chay": {
+    "image": "images/groups/lau-chay.webp",
+    "imageAlt": "Lẩu nấm chay thập cẩm với nấm, đậu hũ, bắp và rau xanh",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "isVegetarianImage": true,
+    "imageApproved": true
+  },
+  "gỏi và rau chay": {
+    "image": "images/groups/goi-va-rau-chay.webp",
+    "imageAlt": "Rau củ luộc và nấm đùi gà nướng kèm kho quẹt chay",
+    "imageCredit": "Ảnh do AI tạo (Gemini)",
+    "imageSource": "",
+    "imageLicense": "AI Generated",
+    "isAI": true,
+    "isVegetarianImage": true,
+    "imageApproved": true
   }
 }

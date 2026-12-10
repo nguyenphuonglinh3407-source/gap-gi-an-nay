@@ -11,6 +11,8 @@
  * - Hiệu ứng chờ với các câu nói hài hước xoay vòng.
  */
 
+import { getDishVisual, findSearchKeywordForRecipe } from './media.js';
+
 // ============================================================================
 // CẤU HÌNH API
 // ============================================================================
@@ -537,9 +539,18 @@ export function initFridge() {
 
       const mapsQuery = encodeURIComponent(`${recipe.name} gần tôi`);
 
+      const imageGroups = (typeof window !== "undefined" && window.__MEALMATE_IMAGE_GROUPS__) || {};
+      const matchedKw = findSearchKeywordForRecipe(recipe, imageGroups);
+      const visual = getDishVisual({ ...recipe, searchKeyword: matchedKw }, imageGroups);
+      const avatarHtml = (visual.type === "image" && visual.src)
+        ? `<div class="recipe-avatar-box" aria-hidden="true">
+             <img class="recipe-avatar-img" src="${visual.src}" alt="${visual.alt || recipe.name}" width="58" height="58" loading="lazy" onerror="this.parentElement.textContent='${visual.emoji}'">
+           </div>`
+        : `<div class="recipe-avatar-box" aria-hidden="true">${visual.emoji}</div>`;
+
       card.innerHTML = `
         <div class="recipe-card-header">
-          <div class="recipe-avatar-box" aria-hidden="true">${recipe.emoji || "🍲"}</div>
+          ${avatarHtml}
           <div class="recipe-badge-group">
             <span class="badge-meta ${recipe.vegetarian ? 'badge-veg-yes' : 'badge-veg-no'}">
               ${recipe.vegetarian ? '🌱 Chay' : '🍖 Mặn'}
