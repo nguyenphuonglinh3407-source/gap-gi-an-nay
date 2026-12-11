@@ -168,16 +168,16 @@ function sleep(ms) {
 }
 
 /**
- * Lấy từ khóa tìm kiếm ngắn gọn cho món ăn:
- * - Ưu tiên searchKeyword trong data/dishes.js
- * - Nếu chưa có searchKeyword thì dùng tên đầy đủ (hoặc rút gọn tối đa 3 từ đầu)
+ * Lấy từ khóa tìm quán trên Google Maps cho món ăn:
+ * - Ưu tiên mapsKeyword trong data/dishes.js (tách biệt hoàn toàn với nhóm ảnh)
+ * - Nếu chưa có mapsKeyword thì rút gọn tối đa 3 từ đầu của tên món
  */
 function getDishKeyword(dish) {
   if (!dish) return '';
-  if (dish.searchKeyword && dish.searchKeyword.trim()) {
-    return dish.searchKeyword.trim();
+  if (dish.mapsKeyword && dish.mapsKeyword.trim()) {
+    return dish.mapsKeyword.trim();
   }
-  return dish.name;
+  return (dish.name || '').trim().split(/\s+/).slice(0, 3).join(' ');
 }
 
 /**

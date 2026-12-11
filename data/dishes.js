@@ -29,7 +29,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Bò xào lửa lớn thơm nức mùi gừng tỏi, húp ngụm nước dùng tỉnh cả ngái ngủ.',
-    searchKeyword: 'phở bò'
+    searchKeyword: 'phở bò',
+    mapsKeyword: 'phở bò'
   },
   {
     id: 'b02',
@@ -39,7 +40,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Thịt gà ta da giòn thịt ngọt, rắc lá chanh thái chỉ thơm bừng buổi sớm.',
-    searchKeyword: 'phở gà'
+    searchKeyword: 'phở gà',
+    mapsKeyword: 'phở gà'
   },
   {
     id: 'b03',
@@ -50,7 +52,8 @@ export const DISHES = [
     emoji: '🍜',
     comment: 'Nước dùng ngọt tự nhiên từ rau củ ninh kỹ, nhẹ bụng thanh tịnh đầu ngày.',
     searchKeyword: 'phở chay',
-    veggieImageGroup: 'phở chay'
+    veggieImageGroup: 'phở chay',
+    mapsKeyword: 'phở chay'
   },
   {
     id: 'b04',
@@ -60,7 +63,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍳',
     comment: 'Lòng đỏ lòng đào béo ngậy chấm bánh mì giòn rụm, sáng ra tràn trề năng lượng.',
-    searchKeyword: 'bánh mì'
+    searchKeyword: 'bánh mì',
+    mapsKeyword: 'bánh mì'
   },
   {
     id: 'b05',
@@ -70,7 +74,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥖',
     comment: 'Gọn gàng vừa tay cầm vừa chạy xe, chí chương cay tê đầu lưỡi.',
-    searchKeyword: 'bánh mì'
+    searchKeyword: 'bánh mì',
+    mapsKeyword: 'bánh mì que'
   },
   {
     id: 'b06',
@@ -81,7 +86,8 @@ export const DISHES = [
     emoji: '🥖',
     comment: 'Ngọt ngào béo thơm mùi bơ sữa tuổi thơ, siêu rẻ mà ấm bụng.',
     searchKeyword: 'bánh chay',
-    veggieImageGroup: 'bánh chay'
+    veggieImageGroup: 'bánh chay',
+    mapsKeyword: 'bánh mì chay'
   },
   {
     id: 'b07',
@@ -97,7 +103,8 @@ export const DISHES = [
     imageSource: 'https://commons.wikimedia.org/wiki/File:B%C3%A1nh_cu%E1%BB%91n_Thanh_Tr%C3%AC.jpg',
     imageLicense: 'Public domain',
     searchKeyword: 'bánh cuốn',
-    imageApproved: true
+    imageApproved: true,
+    mapsKeyword: 'bánh cuốn'
   },
   {
     id: 'b08',
@@ -108,7 +115,8 @@ export const DISHES = [
     emoji: '🥟',
     comment: 'Thanh mát chấm nước tương tỏi ớt, ăn bao nhiêu đĩa cũng không ngán.',
     searchKeyword: 'bánh chay',
-    veggieImageGroup: 'bánh chay'
+    veggieImageGroup: 'bánh chay',
+    mapsKeyword: 'bánh cuốn chay'
   },
   {
     id: 'b09',
@@ -124,7 +132,8 @@ export const DISHES = [
     imageSource: 'https://commons.wikimedia.org/wiki/File:X%C3%B4i_x%C3%A9o.jpg',
     imageLicense: 'CC BY-SA 4.0',
     searchKeyword: 'xôi',
-    imageApproved: true
+    imageApproved: true,
+    mapsKeyword: 'xôi xéo'
   },
   {
     id: 'b10',
@@ -135,7 +144,8 @@ export const DISHES = [
     emoji: '🌽',
     comment: 'Hạt bắp dẻo bung hạt sen dừa nạo, gói lá chuối thơm nức mùi quê.',
     searchKeyword: 'xôi',
-    veggieImageGroup: 'xôi'
+    veggieImageGroup: 'xôi',
+    mapsKeyword: 'xôi bắp chay'
   },
   {
     id: 'b11',
@@ -152,7 +162,8 @@ export const DISHES = [
     imageLicense: 'Public domain',
     searchKeyword: 'xôi',
     imageApproved: true,
-    veggieImageGroup: 'xôi'
+    veggieImageGroup: 'xôi',
+    mapsKeyword: 'xôi gấc chay'
   },
   {
     id: 'b12',
@@ -168,7 +179,8 @@ export const DISHES = [
     imageSource: 'https://commons.wikimedia.org/wiki/File:B%C3%BAn_m%E1%BB%8Dc_s%C6%B0%E1%BB%9Dn.jpg',
     imageLicense: 'CC BY-SA 4.0',
     searchKeyword: 'bún mọc',
-    imageApproved: true
+    imageApproved: true,
+    mapsKeyword: 'bún mọc'
   },
   {
     id: 'b13',
@@ -184,7 +196,8 @@ export const DISHES = [
     imageSource: 'https://commons.wikimedia.org/wiki/File:B%C3%BAn_thang.JPG',
     imageLicense: 'CC BY-SA 3.0',
     searchKeyword: 'bún mọc',
-    imageApproved: true
+    imageApproved: true,
+    mapsKeyword: 'bún thang'
   },
   {
     id: 'b14',
@@ -195,7 +208,8 @@ export const DISHES = [
     emoji: '🥘',
     comment: 'Chua thanh vị giấm bỗng tự nhiên, riêu đậu bồng bềnh đưa miệng.',
     searchKeyword: 'món nước chay',
-    veggieImageGroup: 'món nước chay'
+    veggieImageGroup: 'món nước chay',
+    mapsKeyword: 'bún riêu chay'
   },
   {
     id: 'b15',
@@ -211,7 +225,8 @@ export const DISHES = [
     imageSource: 'https://commons.wikimedia.org/wiki/File:Ch%C3%A1o_l%C3%B2ng.jpg',
     imageLicense: 'CC BY 2.0',
     searchKeyword: 'cháo',
-    imageApproved: true
+    imageApproved: true,
+    mapsKeyword: 'cháo lòng'
   },
   {
     id: 'b16',
@@ -222,7 +237,8 @@ export const DISHES = [
     emoji: '🥣',
     comment: 'Mát ruột bổ tỳ, món cháo mộc mạc nuôi lớn biết bao thế hệ học trò.',
     searchKeyword: 'cháo',
-    veggieImageGroup: 'cháo chay'
+    veggieImageGroup: 'cháo chay',
+    mapsKeyword: 'cháo chay'
   },
   {
     id: 'b17',
@@ -233,7 +249,8 @@ export const DISHES = [
     emoji: '🥣',
     comment: 'Bổ dưỡng nhẹ bụng, chuẩn chế độ ăn healthy thanh lọc cơ thể.',
     searchKeyword: 'cháo',
-    veggieImageGroup: 'cháo chay'
+    veggieImageGroup: 'cháo chay',
+    mapsKeyword: 'cháo chay'
   },
   {
     id: 'b18',
@@ -243,7 +260,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥟',
     comment: 'Vỏ bánh trắng phau xốp mềm, cắn ngập chân răng nhân thịt đậm đà.',
-    searchKeyword: 'bánh bao'
+    searchKeyword: 'bánh bao',
+    mapsKeyword: 'bánh bao'
   },
   {
     id: 'b19',
@@ -254,7 +272,8 @@ export const DISHES = [
     emoji: '🥟',
     comment: 'Nhân nấm xào thơm tiêu đen, ấm nóng đôi tay sớm mùa đông.',
     searchKeyword: 'bánh chay',
-    veggieImageGroup: 'bánh chay'
+    veggieImageGroup: 'bánh chay',
+    mapsKeyword: 'bánh bao chay'
   },
   {
     id: 'b20',
@@ -264,7 +283,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Âm thanh gõ lách cách thân quen, sợi hủ tiếu dai dai chan nước hầm xương.',
-    searchKeyword: 'hủ tiếu'
+    searchKeyword: 'hủ tiếu',
+    mapsKeyword: 'hủ tiếu'
   },
   {
     id: 'b21',
@@ -274,7 +294,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍲',
     comment: 'Thịt lươn chiên giòn tan trong miệng, cay xè hạt tiêu đập tan cơn ngái ngủ.',
-    searchKeyword: 'miến'
+    searchKeyword: 'miến',
+    mapsKeyword: 'miến lươn'
   },
   {
     id: 'b22',
@@ -284,7 +305,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥖',
     comment: 'Ngập tràn phô mai béo ngậy kéo sợi, ăn xong tỉnh táo học tập cả sáng.',
-    searchKeyword: 'bánh mì'
+    searchKeyword: 'bánh mì',
+    mapsKeyword: 'bánh mì'
   },
 
   // ==========================================
@@ -298,7 +320,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍛',
     comment: 'Hương vị Sài Gòn kinh điển, sườn nướng thơm nức mũi cả xóm!',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm tấm'
   },
   {
     id: 'l02',
@@ -309,7 +332,8 @@ export const DISHES = [
     emoji: '🍱',
     comment: 'Thanh tịnh tâm hồn, ăn xong thấy nhân từ với cả thế giới.',
     searchKeyword: 'cơm',
-    veggieImageGroup: 'cơm chay'
+    veggieImageGroup: 'cơm chay',
+    mapsKeyword: 'cơm tấm chay'
   },
   {
     id: 'l03',
@@ -319,7 +343,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥗',
     comment: 'Chả nướng than hoa thơm lừng quyện cùng nước mắm chua ngọt ấm bụng.',
-    searchKeyword: 'bún chả'
+    searchKeyword: 'bún chả',
+    mapsKeyword: 'bún chả'
   },
   {
     id: 'l04',
@@ -329,7 +354,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Nước dùng trong veo thơm nức hồi quế, húp ngụm đầu tiên tỉnh cả người!',
-    searchKeyword: 'phở bò'
+    searchKeyword: 'phở bò',
+    mapsKeyword: 'phở bò'
   },
   {
     id: 'l05',
@@ -340,7 +366,8 @@ export const DISHES = [
     emoji: '🍜',
     comment: 'Ngọt tự nhiên từ củ cải và bắp mỹ, nhẹ bụng thanh tao cả buổi chiều.',
     searchKeyword: 'phở chay',
-    veggieImageGroup: 'phở chay'
+    veggieImageGroup: 'phở chay',
+    mapsKeyword: 'phở chay'
   },
   {
     id: 'l06',
@@ -350,7 +377,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥖',
     comment: 'Nhanh - gọn - giòn rụm, cứu rỗi những buổi trưa chạy deadline sấp mặt.',
-    searchKeyword: 'bánh mì'
+    searchKeyword: 'bánh mì',
+    mapsKeyword: 'bánh mì'
   },
   {
     id: 'l07',
@@ -361,7 +389,8 @@ export const DISHES = [
     emoji: '🥖',
     comment: 'Rẻ bất ngờ, thơm phức mùi bơ thực vật và nấm xào tiêu đen.',
     searchKeyword: 'bánh chay',
-    veggieImageGroup: 'bánh chay'
+    veggieImageGroup: 'bánh chay',
+    mapsKeyword: 'bánh mì chay'
   },
   {
     id: 'l08',
@@ -371,7 +400,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍲',
     comment: 'Cay nồng đậm đà vị mắm ruốc, ăn xong mồ hôi tuôn như tắm.',
-    searchKeyword: 'bún bò'
+    searchKeyword: 'bún bò',
+    mapsKeyword: 'bún bò Huế'
   },
   {
     id: 'l09',
@@ -382,7 +412,8 @@ export const DISHES = [
     emoji: '🍲',
     comment: 'Vị sả ớt thơm cay đúng điệu, đậu hũ thấm vị ăn cực dính.',
     searchKeyword: 'món nước chay',
-    veggieImageGroup: 'món nước chay'
+    veggieImageGroup: 'món nước chay',
+    mapsKeyword: 'bún bò chay'
   },
   {
     id: 'l10',
@@ -392,7 +423,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍗',
     comment: 'Da giòn tan rôm rốp, cơm đỏ béo ngậy, quên luôn chế độ ăn kiêng.',
-    searchKeyword: 'cơm gà'
+    searchKeyword: 'cơm gà',
+    mapsKeyword: 'cơm gà'
   },
   {
     id: 'l11',
@@ -402,7 +434,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥣',
     comment: 'Tôm mực thịt bằm trứng cút, khô hay nước đều cuốn hút kỳ lạ.',
-    searchKeyword: 'hủ tiếu'
+    searchKeyword: 'hủ tiếu',
+    mapsKeyword: 'hủ tiếu'
   },
   {
     id: 'l12',
@@ -413,7 +446,8 @@ export const DISHES = [
     emoji: '🥣',
     comment: 'Nước hầm củ quả ngọt lịm tự nhiên, vừa ngon vừa lành cho bao tử.',
     searchKeyword: 'món nước chay',
-    veggieImageGroup: 'món nước chay'
+    veggieImageGroup: 'món nước chay',
+    mapsKeyword: 'hủ tiếu chay'
   },
   {
     id: 'l13',
@@ -423,7 +457,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥒',
     comment: 'Mắm tôm đánh sủi bọt thêm tắc ớt cay xè, chiều nay khỏi thở vào mặt ai!',
-    searchKeyword: 'bún đậu'
+    searchKeyword: 'bún đậu',
+    mapsKeyword: 'bún đậu'
   },
   {
     id: 'l14',
@@ -434,7 +469,8 @@ export const DISHES = [
     emoji: '🥢',
     comment: 'Đậu rán vàng giòn chấm tương ớt cay ngọt, phiên bản lịch sự thơm tho.',
     searchKeyword: 'bún đậu',
-    veggieImageGroup: 'bún đậu'
+    veggieImageGroup: 'bún đậu',
+    mapsKeyword: 'bún đậu chay'
   },
   {
     id: 'l15',
@@ -444,7 +480,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍳',
     comment: 'Hạt cơm săn bóng giòn giòn, dưa chua xào bò mềm bao hao cơm.',
-    searchKeyword: 'cơm chiên'
+    searchKeyword: 'cơm chiên',
+    mapsKeyword: 'cơm rang'
   },
   {
     id: 'l16',
@@ -455,7 +492,8 @@ export const DISHES = [
     emoji: '🍍',
     comment: 'Màu vàng rực rỡ, vị chua ngọt lạ miệng kích thích mọi giác quan.',
     searchKeyword: 'cơm chiên',
-    veggieImageGroup: 'cơm chiên chay'
+    veggieImageGroup: 'cơm chiên chay',
+    mapsKeyword: 'cơm chiên chay'
   },
   {
     id: 'l17',
@@ -465,7 +503,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Nước nhưn đậm đà chấm bánh tráng mè nướng giòn rụm.',
-    searchKeyword: 'mì xào'
+    searchKeyword: 'mì xào',
+    mapsKeyword: 'mì Quảng'
   },
   {
     id: 'l18',
@@ -476,7 +515,8 @@ export const DISHES = [
     emoji: '🍜',
     comment: 'Sợi mì mềm vàng óng ả, rắc thêm đậu phộng rang giã nhỏ bùi béo.',
     searchKeyword: 'mì xào',
-    veggieImageGroup: 'món nước chay'
+    veggieImageGroup: 'món nước chay',
+    mapsKeyword: 'mì Quảng chay'
   },
   {
     id: 'l19',
@@ -486,7 +526,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🦀',
     comment: 'Thịt cua tươi rói ngập bát, ăn xong ví tiền thở dốc nhưng miệng mỉm cười.',
-    searchKeyword: 'bánh canh'
+    searchKeyword: 'bánh canh',
+    mapsKeyword: 'bánh canh cua'
   },
   {
     id: 'l20',
@@ -497,7 +538,8 @@ export const DISHES = [
     emoji: '🥣',
     comment: 'Nước cốt dừa thơm béo thoang thoảng quyện sợi bánh mềm dẻo.',
     searchKeyword: 'bánh canh',
-    veggieImageGroup: 'món nước chay'
+    veggieImageGroup: 'món nước chay',
+    mapsKeyword: 'bánh canh chay'
   },
   {
     id: 'l21',
@@ -507,7 +549,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍲',
     comment: 'Cơm cháy giòn tan đáy niêu, cá kho keo quánh đậm đà chuẩn vị mẹ nấu.',
-    searchKeyword: 'cơm niêu'
+    searchKeyword: 'cơm niêu',
+    mapsKeyword: 'cơm niêu'
   },
   {
     id: 'l22',
@@ -518,7 +561,8 @@ export const DISHES = [
     emoji: '🍲',
     comment: 'Mộc mạc giản dị mà vét sạch tận hạt cơm cháy cuối cùng trong niêu.',
     searchKeyword: 'cơm niêu',
-    veggieImageGroup: 'cơm chay'
+    veggieImageGroup: 'cơm chay',
+    mapsKeyword: 'cơm niêu chay'
   },
   {
     id: 'l23',
@@ -528,7 +572,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥘',
     comment: 'Gạch cua bồng bềnh, cà chua đo đỏ, giấm bỗng chua thanh dịu ngọt.',
-    searchKeyword: 'bún riêu'
+    searchKeyword: 'bún riêu',
+    mapsKeyword: 'bún riêu'
   },
   {
     id: 'l24',
@@ -539,7 +584,8 @@ export const DISHES = [
     emoji: '🥘',
     comment: 'Ria riêu giả bằng váng đậu và nấm cực khéo, vị chua nhẹ đưa miệng.',
     searchKeyword: 'món nước chay',
-    veggieImageGroup: 'món nước chay'
+    veggieImageGroup: 'món nước chay',
+    mapsKeyword: 'bún riêu chay'
   },
   {
     id: 'l25',
@@ -549,7 +595,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍱',
     comment: 'Sang chảnh chuẩn văn phòng xịn sò, thịt bò mềm tan thơm mùi tương Nhật.',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm Nhật'
   },
   {
     id: 'l26',
@@ -560,7 +607,8 @@ export const DISHES = [
     emoji: '🍣',
     comment: 'Cơm dẻo chua dịu cuộn bơ, dưa chuột và nấm đông cô sốt teriyaki.',
     searchKeyword: 'sushi',
-    veggieImageGroup: 'sushi'
+    veggieImageGroup: 'sushi',
+    mapsKeyword: 'sushi chay'
   },
   {
     id: 'l27',
@@ -570,7 +618,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍖',
     comment: 'Cầm cọng sườn gặm đã đời, sốt BBQ nâu óng bám dính từng thớ thịt.',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm sườn'
   },
   {
     id: 'l28',
@@ -580,7 +629,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🌶️',
     comment: 'Thử thách độ lì lợm của dạ dày, vừa ăn vừa xin thêm khăn giấy lau nước mắt.',
-    searchKeyword: 'mì xào'
+    searchKeyword: 'mì xào',
+    mapsKeyword: 'mì cay'
   },
   {
     id: 'l29',
@@ -590,7 +640,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥓',
     comment: 'Da heo nổ cốm giòn rụm, mỡ ngậy vừa phải ăn cùng bánh hỏi mềm mướt.',
-    searchKeyword: 'bánh bèo'
+    searchKeyword: 'bánh bèo',
+    mapsKeyword: 'bánh hỏi'
   },
   {
     id: 'l30',
@@ -600,7 +651,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🫕',
     comment: 'Độc thân cũng phải ăn ngon! Nồi lẩu sôi sùng sục cay cay chua chua.',
-    searchKeyword: 'lẩu'
+    searchKeyword: 'lẩu',
+    mapsKeyword: 'lẩu Thái'
   },
   {
     id: 'l31',
@@ -610,7 +662,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥗',
     comment: 'Trộn đều bát bún với rau sống tươi non, chan mắm tỏi ớt là hết sẩy.',
-    searchKeyword: 'bún chả'
+    searchKeyword: 'bún chả',
+    mapsKeyword: 'bún thịt nướng'
   },
   {
     id: 'l32',
@@ -621,7 +674,8 @@ export const DISHES = [
     emoji: '🥗',
     comment: 'Món ăn quốc dân của sinh viên cuối tháng: siêu no, siêu rẻ, bổ dưỡng!',
     searchKeyword: 'cơm',
-    veggieImageGroup: 'cơm chay'
+    veggieImageGroup: 'cơm chay',
+    mapsKeyword: 'cơm chay'
   },
 
   // ==========================================
@@ -635,7 +689,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍲',
     comment: 'Cơm nóng dẻo thơm, sườn óng ánh sốt chua ngọt chuẩn vị mâm cơm mẹ nấu.',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm gia đình'
   },
   {
     id: 'dn02',
@@ -646,7 +701,8 @@ export const DISHES = [
     emoji: '🍱',
     comment: 'Bữa cơm tối đạm bạc mà ấm áp tình thân, nhẹ bụng ngủ ngon không lo mỡ.',
     searchKeyword: 'cơm',
-    veggieImageGroup: 'cơm chay'
+    veggieImageGroup: 'cơm chay',
+    mapsKeyword: 'cơm chay'
   },
   {
     id: 'dn03',
@@ -656,7 +712,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍳',
     comment: 'Đơn giản mà gây nghiện, hạt cơm săn giòn vàng ruộm cứu đói cuối tháng.',
-    searchKeyword: 'cơm chiên'
+    searchKeyword: 'cơm chiên',
+    mapsKeyword: 'cơm rang'
   },
   {
     id: 'dn04',
@@ -667,7 +724,8 @@ export const DISHES = [
     emoji: '🍳',
     comment: 'Hạt cơm thơm nức mũi mùi tỏi phi, nấm dai ngọt sần sật.',
     searchKeyword: 'cơm chiên',
-    veggieImageGroup: 'cơm chiên chay'
+    veggieImageGroup: 'cơm chiên chay',
+    mapsKeyword: 'cơm chiên chay'
   },
   {
     id: 'dn05',
@@ -677,7 +735,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍲',
     comment: 'Nước kho keo quánh đậm đà ăn kèm canh chua thanh mát, vét cạn nồi cơm.',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm niêu'
   },
   {
     id: 'dn06',
@@ -687,7 +746,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥘',
     comment: 'Miếng thịt vuông vức mềm rục, mỡ trong veo béo ngậy tan ngay đầu lưỡi.',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm'
   },
   {
     id: 'dn07',
@@ -698,7 +758,8 @@ export const DISHES = [
     emoji: '🍲',
     comment: 'Thấm đượm sốt tương sánh đặc, cay nồng hạt tiêu ấm sực bữa tối se lạnh.',
     searchKeyword: 'đậu hũ',
-    veggieImageGroup: 'đậu hũ'
+    veggieImageGroup: 'đậu hũ',
+    mapsKeyword: 'đậu hũ chay'
   },
   {
     id: 'dn08',
@@ -708,7 +769,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🫕',
     comment: 'Nước dùng chua ngọt sôi sục, cuốn bánh tráng rau rừng chấm mắm nêm đã đời.',
-    searchKeyword: 'lẩu'
+    searchKeyword: 'lẩu',
+    mapsKeyword: 'lẩu bò'
   },
   {
     id: 'dn09',
@@ -718,7 +780,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🫕',
     comment: 'Hương vị đặc sản phố núi, vị the the của lá é hòa quyện vị ngọt của gà ta.',
-    searchKeyword: 'lẩu'
+    searchKeyword: 'lẩu',
+    mapsKeyword: 'lẩu gà'
   },
   {
     id: 'dn10',
@@ -729,7 +792,8 @@ export const DISHES = [
     emoji: '🫕',
     comment: 'Nồi lẩu thanh khiết 7 loại nấm tươi ngọt lịm tự nhiên, detox cơ thể.',
     searchKeyword: 'lẩu',
-    veggieImageGroup: 'lẩu chay'
+    veggieImageGroup: 'lẩu chay',
+    mapsKeyword: 'lẩu nấm chay'
   },
   {
     id: 'dn11',
@@ -739,7 +803,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🫕',
     comment: 'Mực tôm nghêu tươi rói, nước lẩu cốt dừa sả ớt húp đến đâu ấm đến đấy.',
-    searchKeyword: 'lẩu'
+    searchKeyword: 'lẩu',
+    mapsKeyword: 'lẩu Thái'
   },
   {
     id: 'dn12',
@@ -749,7 +814,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥩',
     comment: 'Thịt bò mềm mọng nước xèo xèo trên đĩa gang, cuộn phô mai béo ngậy.',
-    searchKeyword: 'bò nướng'
+    searchKeyword: 'bò nướng',
+    mapsKeyword: 'bò nướng'
   },
   {
     id: 'dn13',
@@ -760,7 +826,8 @@ export const DISHES = [
     emoji: '🍄',
     comment: 'Mùi chao nướng thơm ngất ngây, ăn kèm rau sống mát rượi.',
     searchKeyword: 'rau củ luộc',
-    veggieImageGroup: 'gỏi và rau chay'
+    veggieImageGroup: 'gỏi và rau chay',
+    mapsKeyword: 'đồ nướng chay'
   },
   {
     id: 'dn14',
@@ -770,7 +837,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Bát bún bốc khói nghi ngút, gân bò dẻo quánh, nước lèo nồng nàn mùi sả.',
-    searchKeyword: 'bún bò'
+    searchKeyword: 'bún bò',
+    mapsKeyword: 'bún bò'
   },
   {
     id: 'dn15',
@@ -780,7 +848,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Vị bùi béo của đậu phộng rang quyện sa tế cay xé lưỡi, ăn xong toát mồ hôi nhẹ người.',
-    searchKeyword: 'hủ tiếu'
+    searchKeyword: 'hủ tiếu',
+    mapsKeyword: 'hủ tiếu'
   },
   {
     id: 'dn16',
@@ -791,7 +860,8 @@ export const DISHES = [
     emoji: '🥣',
     comment: 'Nước hầm củ quả trong veo thanh đạm, sợi hủ tiếu dai ngon dễ tiêu hóa.',
     searchKeyword: 'món nước chay',
-    veggieImageGroup: 'món nước chay'
+    veggieImageGroup: 'món nước chay',
+    mapsKeyword: 'hủ tiếu chay'
   },
   {
     id: 'dn17',
@@ -801,7 +871,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍲',
     comment: 'Sợi miến dong trong suốt ngấm nước luộc gà béo ngọt, ấm bụng đêm muộn.',
-    searchKeyword: 'miến'
+    searchKeyword: 'miến',
+    mapsKeyword: 'miến gà'
   },
   {
     id: 'dn18',
@@ -812,7 +883,8 @@ export const DISHES = [
     emoji: '🥗',
     comment: 'Sợi miến tơi mềm óng ả, hạt sen bùi bùi ăn no mà không lo nặng bụng.',
     searchKeyword: 'miến',
-    veggieImageGroup: 'món xào chiên chay'
+    veggieImageGroup: 'món xào chiên chay',
+    mapsKeyword: 'miến xào chay'
   },
   {
     id: 'dn19',
@@ -822,7 +894,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥞',
     comment: 'Vỏ vàng giòn tan cuốn xấp rau cải xanh, chấm mắm chua ngọt rôm rốp vui tai.',
-    searchKeyword: 'bánh xèo'
+    searchKeyword: 'bánh xèo',
+    mapsKeyword: 'bánh xèo'
   },
   {
     id: 'dn20',
@@ -833,7 +906,8 @@ export const DISHES = [
     emoji: '🥞',
     comment: 'Nước cốt dừa thơm béo, nấm giòn ngọt tự nhiên cuốn rau tươi mát lành.',
     searchKeyword: 'bánh xèo',
-    veggieImageGroup: 'bánh chay'
+    veggieImageGroup: 'bánh chay',
+    mapsKeyword: 'bánh xèo chay'
   },
   {
     id: 'dn21',
@@ -843,7 +917,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍗',
     comment: 'Da vàng óng giòn cay, thịt ngọt mềm chấm muối ớt sữa đặc ngon muốn xỉu.',
-    searchKeyword: 'gà nướng'
+    searchKeyword: 'gà nướng',
+    mapsKeyword: 'gà nướng'
   },
   {
     id: 'dn22',
@@ -853,7 +928,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥣',
     comment: 'Thịt ếch kho kẹo sánh đậm màu nâu cánh gián, rưới đẫm lên bát cháo trắng thơm lừng.',
-    searchKeyword: 'cháo'
+    searchKeyword: 'cháo',
+    mapsKeyword: 'cháo ếch'
   },
   {
     id: 'dn23',
@@ -864,7 +940,8 @@ export const DISHES = [
     emoji: '🥣',
     comment: 'Thanh lọc độc tố, đậu hũ mềm mướt tan trong miệng giúp ngủ sâu giấc.',
     searchKeyword: 'đậu hũ',
-    veggieImageGroup: 'đậu hũ'
+    veggieImageGroup: 'đậu hũ',
+    mapsKeyword: 'cơm chay'
   },
   {
     id: 'dn24',
@@ -874,7 +951,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍛',
     comment: 'Cơm cháy giòn rụm dưới đáy niêu, cá thu tươi ngọt thịt sốt cà đậm vị.',
-    searchKeyword: 'cơm niêu'
+    searchKeyword: 'cơm niêu',
+    mapsKeyword: 'cơm niêu'
   },
   {
     id: 'dn25',
@@ -885,7 +963,8 @@ export const DISHES = [
     emoji: '🍛',
     comment: 'Cơm cháy giòn tan quẹt sốt nấm kho quánh, đơn giản mà gây nghiện.',
     searchKeyword: 'cơm niêu',
-    veggieImageGroup: 'cơm chay'
+    veggieImageGroup: 'cơm chay',
+    mapsKeyword: 'cơm niêu chay'
   },
   {
     id: 'dn26',
@@ -895,7 +974,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🫕',
     comment: 'Ria cua bồng bềnh thơm mùi giấm bỗng, tụ tập bạn bè là tuyệt đỉnh.',
-    searchKeyword: 'lẩu'
+    searchKeyword: 'lẩu',
+    mapsKeyword: 'lẩu cua đồng'
   },
 
   // ==========================================
@@ -910,7 +990,8 @@ export const DISHES = [
     emoji: '☕',
     comment: 'Cú đấm caffeine đập tan cơn buồn ngủ gà gật của buổi chiều.',
     searchKeyword: 'cà phê',
-    veggieImageGroup: 'cà phê'
+    veggieImageGroup: 'cà phê',
+    mapsKeyword: 'cà phê'
   },
   {
     id: 'd02',
@@ -921,7 +1002,8 @@ export const DISHES = [
     emoji: '🥛',
     comment: 'Dành cho hội ghiền cà phê nhưng sợ tim đập thình thịch.',
     searchKeyword: 'cà phê',
-    veggieImageGroup: 'cà phê'
+    veggieImageGroup: 'cà phê',
+    mapsKeyword: 'bạc xỉu'
   },
   {
     id: 'd03',
@@ -932,7 +1014,8 @@ export const DISHES = [
     emoji: '🧋',
     comment: 'Một ly trà sữa bằng ba ngày chạy bộ, nhưng nốt hôm nay thôi!',
     searchKeyword: 'trà sữa',
-    veggieImageGroup: 'trà sữa'
+    veggieImageGroup: 'trà sữa',
+    mapsKeyword: 'trà sữa'
   },
   {
     id: 'd04',
@@ -943,7 +1026,8 @@ export const DISHES = [
     emoji: '🧋',
     comment: 'Hút một hơi nhai mỏi cơ hàm, no đến tận bữa tối.',
     searchKeyword: 'trà sữa',
-    veggieImageGroup: 'trà sữa'
+    veggieImageGroup: 'trà sữa',
+    mapsKeyword: 'trà sữa'
   },
   {
     id: 'd05',
@@ -954,7 +1038,8 @@ export const DISHES = [
     emoji: '🍑',
     comment: 'Hương sả thoang thoảng, đào miếng giòn sần sật thổi bay nóng bức.',
     searchKeyword: 'trà trái cây',
-    veggieImageGroup: 'trà trái cây'
+    veggieImageGroup: 'trà trái cây',
+    mapsKeyword: 'trà đào'
   },
   {
     id: 'd06',
@@ -965,7 +1050,8 @@ export const DISHES = [
     emoji: '🍓',
     comment: 'Màu hồng ngọc xinh xắn, uống vào thấy tâm hồn đẹp gái/đẹp trai lên hẳn.',
     searchKeyword: 'trà trái cây',
-    veggieImageGroup: 'trà trái cây'
+    veggieImageGroup: 'trà trái cây',
+    mapsKeyword: 'trà trái cây'
   },
   {
     id: 'd07',
@@ -976,7 +1062,8 @@ export const DISHES = [
     emoji: '🪷',
     comment: 'Vị bùi bùi của hạt sen, giòn ngọt của củ năng cùng lớp váng sữa béo ngậy.',
     searchKeyword: 'trà trái cây',
-    veggieImageGroup: 'trà trái cây'
+    veggieImageGroup: 'trà trái cây',
+    mapsKeyword: 'trà sen vàng'
   },
   {
     id: 'd08',
@@ -987,7 +1074,8 @@ export const DISHES = [
     emoji: '🍋',
     comment: 'Bình dân vô địch, chua ngọt đê mê, vừa uống vừa buôn chuyện xuyên trưa.',
     searchKeyword: 'trà trái cây',
-    veggieImageGroup: 'trà trái cây'
+    veggieImageGroup: 'trà trái cây',
+    mapsKeyword: 'trà tắc'
   },
   {
     id: 'd09',
@@ -998,7 +1086,8 @@ export const DISHES = [
     emoji: '🥤',
     comment: 'Ngọt béo lịm tim, ngụm đầu bỡ ngỡ, ngụm thứ hai say đắm.',
     searchKeyword: 'nước ép',
-    veggieImageGroup: 'nước ép'
+    veggieImageGroup: 'nước ép',
+    mapsKeyword: 'nước mía'
   },
   {
     id: 'd10',
@@ -1009,7 +1098,8 @@ export const DISHES = [
     emoji: '🥑',
     comment: 'Đặc sánh mịn màng, vị béo ngậy tự nhiên cung cấp vitamin tích cực.',
     searchKeyword: 'nước ép',
-    veggieImageGroup: 'nước ép'
+    veggieImageGroup: 'nước ép',
+    mapsKeyword: 'sinh tố'
   },
   {
     id: 'd11',
@@ -1020,7 +1110,8 @@ export const DISHES = [
     emoji: '🥕',
     comment: 'Nạp vitamin C sáng mắt đẹp da, rửa sạch mệt mỏi văn phòng.',
     searchKeyword: 'nước ép',
-    veggieImageGroup: 'nước ép'
+    veggieImageGroup: 'nước ép',
+    mapsKeyword: 'nước ép'
   },
   {
     id: 'd12',
@@ -1031,7 +1122,8 @@ export const DISHES = [
     emoji: '🍵',
     comment: 'Xanh mướt dịu mắt, vị đắng nhẹ tinh tế của trà xanh Kyoto.',
     searchKeyword: 'trà sữa',
-    veggieImageGroup: 'trà sữa'
+    veggieImageGroup: 'trà sữa',
+    mapsKeyword: 'matcha đá xay'
   },
   {
     id: 'd13',
@@ -1042,7 +1134,8 @@ export const DISHES = [
     emoji: '🍹',
     comment: 'Vị chua thanh mát lành, gu thưởng thức cà phê thời thượng của dân chill.',
     searchKeyword: 'cà phê',
-    veggieImageGroup: 'cà phê'
+    veggieImageGroup: 'cà phê',
+    mapsKeyword: 'cold brew'
   },
   {
     id: 'd14',
@@ -1053,7 +1146,8 @@ export const DISHES = [
     emoji: '🍷',
     comment: 'Lăn tăn bọt khí ga tự nhiên, hỗ trợ tiêu hóa sau bữa trưa no ứ nự.',
     searchKeyword: 'trà trái cây',
-    veggieImageGroup: 'trà trái cây'
+    veggieImageGroup: 'trà trái cây',
+    mapsKeyword: 'kombucha'
   },
   {
     id: 'd15',
@@ -1064,7 +1158,8 @@ export const DISHES = [
     emoji: '🥥',
     comment: 'Thuần khiết từ thiên nhiên, ngọt thanh tự nhiên không hạt đường hoá học.',
     searchKeyword: 'nước ép',
-    veggieImageGroup: 'nước ép'
+    veggieImageGroup: 'nước ép',
+    mapsKeyword: 'nước dừa'
   },
   {
     id: 'd16',
@@ -1075,7 +1170,8 @@ export const DISHES = [
     emoji: '🧋',
     comment: 'Đường đen chảy vân hổ nghệ thuật, lắc 18 lần trước khi cắm ống hút nha!',
     searchKeyword: 'trà sữa',
-    veggieImageGroup: 'trà sữa'
+    veggieImageGroup: 'trà sữa',
+    mapsKeyword: 'trà sữa'
   },
   {
     id: 'd17',
@@ -1086,7 +1182,8 @@ export const DISHES = [
     emoji: '🍈',
     comment: 'Cơn sốt đường phố một thời, nhai tép mãng cầu chua giòn đã cái nư.',
     searchKeyword: 'trà trái cây',
-    veggieImageGroup: 'trà trái cây'
+    veggieImageGroup: 'trà trái cây',
+    mapsKeyword: 'trà mãng cầu'
   },
   {
     id: 'd18',
@@ -1097,7 +1194,8 @@ export const DISHES = [
     emoji: '🫐',
     comment: 'Vừa ngon vừa ảo diệu, chụp tấm hình sống ảo đăng story hút nghìn like.',
     searchKeyword: 'trà trái cây',
-    veggieImageGroup: 'trà trái cây'
+    veggieImageGroup: 'trà trái cây',
+    mapsKeyword: 'trà măng cụt'
   },
   {
     id: 'd19',
@@ -1108,7 +1206,8 @@ export const DISHES = [
     emoji: '☕',
     comment: 'Mặn mặn ngọt ngọt đăng đắng, vị giác thăng hoa sau lớp kem muối bồng bềnh.',
     searchKeyword: 'cà phê',
-    veggieImageGroup: 'cà phê'
+    veggieImageGroup: 'cà phê',
+    mapsKeyword: 'cà phê muối'
   },
   {
     id: 'd20',
@@ -1118,7 +1217,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥚',
     comment: 'Kem trứng đánh bông mịn như mây, thơm lừng hương cà phê robusta nồng đượm.',
-    searchKeyword: 'cà phê'
+    searchKeyword: 'cà phê',
+    mapsKeyword: 'cà phê trứng'
   },
   {
     id: 'd21',
@@ -1129,7 +1229,8 @@ export const DISHES = [
     emoji: '🥣',
     comment: 'Cùi bưởi giòn sần sật không chút vị đắng, đậu xanh mềm thơm béo.',
     searchKeyword: 'nước ép',
-    veggieImageGroup: 'nước ép'
+    veggieImageGroup: 'nước ép',
+    mapsKeyword: 'chè bưởi'
   },
   {
     id: 'd22',
@@ -1140,7 +1241,8 @@ export const DISHES = [
     emoji: '🌿',
     comment: 'Mát gan giải độc, da láng mịn như da em bé chỉ với một ly xanh mướt.',
     searchKeyword: 'nước ép',
-    veggieImageGroup: 'nước ép'
+    veggieImageGroup: 'nước ép',
+    mapsKeyword: 'rau má'
   },
 
   // ==========================================
@@ -1154,7 +1256,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥗',
     comment: 'Món ăn vặt huyền thoại mọi cổng trường, ăn một miếng là gắp lia lịa.',
-    searchKeyword: 'bánh tráng'
+    searchKeyword: 'bánh tráng',
+    mapsKeyword: 'bánh tráng trộn'
   },
   {
     id: 's02',
@@ -1164,7 +1267,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍕',
     comment: 'Pizza Việt Nam phiên bản nướng than hồng, giòn rụm thơm lừng sốt me mayo.',
-    searchKeyword: 'bánh tráng'
+    searchKeyword: 'bánh tráng',
+    mapsKeyword: 'bánh tráng nướng'
   },
   {
     id: 's03',
@@ -1175,7 +1279,8 @@ export const DISHES = [
     emoji: '🌯',
     comment: 'Béo ngậy thơm nức mũi hành phi và sốt bơ trứng gà chay thơm lừng.',
     searchKeyword: 'bánh tráng',
-    veggieImageGroup: 'bánh chay'
+    veggieImageGroup: 'bánh chay',
+    mapsKeyword: 'bánh tráng chay'
   },
   {
     id: 's04',
@@ -1185,7 +1290,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍢',
     comment: 'Đảo đẫm nước mắm keo tỏi ớt xào tóp mỡ, hít hà mùi thơm điếc mũi.',
-    searchKeyword: 'đồ chiên'
+    searchKeyword: 'đồ chiên',
+    mapsKeyword: 'cá viên chiên'
   },
   {
     id: 's05',
@@ -1196,7 +1302,8 @@ export const DISHES = [
     emoji: '🧀',
     comment: 'Vỏ ngoài giòn tan, bên trong mềm mướt như tan trong miệng.',
     searchKeyword: 'đậu hũ',
-    veggieImageGroup: 'đậu hũ'
+    veggieImageGroup: 'đậu hũ',
+    mapsKeyword: 'đậu hũ chiên'
   },
   {
     id: 's06',
@@ -1207,7 +1314,8 @@ export const DISHES = [
     emoji: '🍟',
     comment: 'Kéo sợi phô mai dài cả mét, ăn một miếng quên hết âu lo đời thường.',
     searchKeyword: 'đồ chiên',
-    veggieImageGroup: 'món xào chiên chay'
+    veggieImageGroup: 'món xào chiên chay',
+    mapsKeyword: 'khoai tây chiên'
   },
   {
     id: 's07',
@@ -1217,7 +1325,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🌽',
     comment: 'Hạt bắp ngọt lịm óng ả quyện bơ thơm lừng và ruốc tôm mằn mặn.',
-    searchKeyword: 'bắp xào'
+    searchKeyword: 'bắp xào',
+    mapsKeyword: 'bắp xào'
   },
   {
     id: 's08',
@@ -1228,7 +1337,8 @@ export const DISHES = [
     emoji: '🌽',
     comment: 'Vị ngọt mộc mạc của đồng quê, nhâm nhi lành bụng không lo mỡ máu.',
     searchKeyword: 'bắp xào',
-    veggieImageGroup: 'bắp xào'
+    veggieImageGroup: 'bắp xào',
+    mapsKeyword: 'bắp hấp chay'
   },
   {
     id: 's09',
@@ -1238,7 +1348,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥭',
     comment: 'Chua chua cay cay rớt nước miếng, nhìn thôi tuyến nước bọt đã hoạt động hết công suất.',
-    searchKeyword: 'nước ép'
+    searchKeyword: 'nước ép',
+    mapsKeyword: 'xoài lắc'
   },
   {
     id: 's10',
@@ -1249,7 +1360,8 @@ export const DISHES = [
     emoji: '🍏',
     comment: 'Giòn sần sật, ngâm thấm đẫm ớt hiểm cay nồng, ăn tỉnh cả ngủ gật.',
     searchKeyword: 'nước ép',
-    veggieImageGroup: 'nước ép'
+    veggieImageGroup: 'nước ép',
+    mapsKeyword: 'cóc ngâm'
   },
   {
     id: 's11',
@@ -1259,7 +1371,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍗',
     comment: 'Giòn sừn sựt đẫm sốt cay ngọt chua thơm nức mùi lá chanh và tắc.',
-    searchKeyword: 'món nhậu'
+    searchKeyword: 'món nhậu',
+    mapsKeyword: 'chân gà'
   },
   {
     id: 's12',
@@ -1270,7 +1383,8 @@ export const DISHES = [
     emoji: '🍌',
     comment: 'Lớp nếp dẻo thơm khói lá chuối, bên trong ngọt lịm chuối sứ chín tới.',
     searchKeyword: 'đồ chiên',
-    veggieImageGroup: 'món xào chiên chay'
+    veggieImageGroup: 'món xào chiên chay',
+    mapsKeyword: 'bánh chuối nướng'
   },
   {
     id: 's13',
@@ -1280,7 +1394,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🌭',
     comment: 'Chấm đẫm tương ớt cay nồng, ăn kèm dưa leo giòn rụm chuẩn bài học trò.',
-    searchKeyword: 'đồ chiên'
+    searchKeyword: 'đồ chiên',
+    mapsKeyword: 'nem chua rán'
   },
   {
     id: 's14',
@@ -1291,7 +1406,8 @@ export const DISHES = [
     emoji: '🍠',
     comment: 'Bên ngoài giòn xốp, bên trong ngọt bùi dẻo quánh hương nước cốt dừa.',
     searchKeyword: 'đồ chiên',
-    veggieImageGroup: 'món xào chiên chay'
+    veggieImageGroup: 'món xào chiên chay',
+    mapsKeyword: 'khoai lang kén'
   },
   {
     id: 's15',
@@ -1301,7 +1417,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥚',
     comment: 'Sốt me sánh kẹo chua ngọt, chấm bánh mì vét sạch đĩa không chừa giọt nào.',
-    searchKeyword: 'món nhậu'
+    searchKeyword: 'món nhậu',
+    mapsKeyword: 'cút lộn'
   },
   {
     id: 's16',
@@ -1311,7 +1428,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🌯',
     comment: 'Thanh đạm mát ruột, tương chấm pha bơ đậu phộng rắc hành phi béo ngậy.',
-    searchKeyword: 'bánh cuốn'
+    searchKeyword: 'bánh cuốn',
+    mapsKeyword: 'gỏi cuốn'
   },
   {
     id: 's17',
@@ -1322,7 +1440,8 @@ export const DISHES = [
     emoji: '🥗',
     comment: 'Rực rỡ sắc màu bắp cải tím, cà rốt, bơ dưa, ăn bao nhiêu cũng không béo.',
     searchKeyword: 'bánh cuốn',
-    veggieImageGroup: 'bánh chay'
+    veggieImageGroup: 'bánh chay',
+    mapsKeyword: 'gỏi cuốn chay'
   },
   {
     id: 's18',
@@ -1332,7 +1451,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥟',
     comment: 'Vỏ vàng ươm giòn tan, nhân xá xíu ứa nước ngọt ngào thơm nức mũi.',
-    searchKeyword: 'bánh bao'
+    searchKeyword: 'bánh bao',
+    mapsKeyword: 'bánh bao chiên'
   },
 
   // ==========================================
@@ -1346,7 +1466,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🦑',
     comment: 'Mực dày mình ngọt lịm, nướng than hoa quẹt sa tế tốn bia phải biết!',
-    searchKeyword: 'hải sản'
+    searchKeyword: 'hải sản',
+    mapsKeyword: 'hải sản'
   },
   {
     id: 'p02',
@@ -1356,7 +1477,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🦐',
     comment: 'Tôm tươi giòn ngọt, sốt cay nồng bật khóc nhưng vẫn đâm đầu chấm tiếp.',
-    searchKeyword: 'hải sản'
+    searchKeyword: 'hải sản',
+    mapsKeyword: 'hải sản'
   },
   {
     id: 'p03',
@@ -1367,7 +1489,8 @@ export const DISHES = [
     emoji: '🍄',
     comment: 'Nấm nướng xèo xèo mọng nước, dai ngọt chẳng thua gì thịt bò thứ thiệt.',
     searchKeyword: 'rau củ luộc',
-    veggieImageGroup: 'gỏi và rau chay'
+    veggieImageGroup: 'gỏi và rau chay',
+    mapsKeyword: 'đồ nướng chay'
   },
   {
     id: 'p04',
@@ -1377,7 +1500,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍗',
     comment: 'Nhai rôm rốp vui tai, muối sả ớt bám đều mặn mà mồi bén số 1.',
-    searchKeyword: 'gà nướng'
+    searchKeyword: 'gà nướng',
+    mapsKeyword: 'sụn gà'
   },
   {
     id: 'p05',
@@ -1387,7 +1511,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🧈',
     comment: 'Đậu mềm như lụa, lướt chảo vàng mặt, mỡ hành xanh mướt ngậy béo.',
-    searchKeyword: 'đậu hũ'
+    searchKeyword: 'đậu hũ',
+    mapsKeyword: 'đậu hũ'
   },
   {
     id: 'p06',
@@ -1398,7 +1523,8 @@ export const DISHES = [
     emoji: '🧈',
     comment: 'Mồi nhắm chay bất bại, vừa rẻ vừa bén, ngồi lai rai tới bến.',
     searchKeyword: 'đậu hũ',
-    veggieImageGroup: 'đậu hũ'
+    veggieImageGroup: 'đậu hũ',
+    mapsKeyword: 'đậu hũ chay'
   },
   {
     id: 'p07',
@@ -1409,7 +1535,8 @@ export const DISHES = [
     emoji: '🥜',
     comment: 'Món quốc dân bàn nhậu: đĩa lạc nhỏ nhưng kéo dài câu chuyện thâu đêm.',
     searchKeyword: 'bắp xào',
-    veggieImageGroup: 'bắp xào'
+    veggieImageGroup: 'bắp xào',
+    mapsKeyword: 'lạc rang'
   },
   {
     id: 'p08',
@@ -1419,7 +1546,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥩',
     comment: 'Thịt bò tơ mềm ngọt cuốn xấp rau rừng chấm mắm nêm đậm vị Củ Chi.',
-    searchKeyword: 'bò nướng'
+    searchKeyword: 'bò nướng',
+    mapsKeyword: 'bò tơ'
   },
   {
     id: 'p09',
@@ -1429,7 +1557,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🫕',
     comment: 'Hơi sang xịn mịn! Nước giấm chua ngọt sôi sục, nhúng thịt mềm mướt.',
-    searchKeyword: 'lẩu'
+    searchKeyword: 'lẩu',
+    mapsKeyword: 'lẩu bò'
   },
   {
     id: 'p10',
@@ -1440,7 +1569,8 @@ export const DISHES = [
     emoji: '🫕',
     comment: 'Thanh lọc cơ thể trên bàn tiệc, 7 loại nấm quý ngọt lành thơm dịu kì.',
     searchKeyword: 'lẩu',
-    veggieImageGroup: 'lẩu chay'
+    veggieImageGroup: 'lẩu chay',
+    mapsKeyword: 'lẩu nấm chay'
   },
   {
     id: 'p11',
@@ -1450,7 +1580,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥘',
     comment: 'Thịt ếch săn chắc ngọt thơm, chấm bánh mì nóng giòn ăn no căng bụng.',
-    searchKeyword: 'món nhậu'
+    searchKeyword: 'món nhậu',
+    mapsKeyword: 'ếch xào lăn'
   },
   {
     id: 'p12',
@@ -1460,7 +1591,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🐚',
     comment: 'Trứng muối béo ngậy thơm lừng ôm trọn từng con ốc hương giòn ngọt.',
-    searchKeyword: 'bánh mì'
+    searchKeyword: 'bánh mì',
+    mapsKeyword: 'ốc hương'
   },
   {
     id: 'p13',
@@ -1470,7 +1602,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🐌',
     comment: 'Rút cọng sả húp ngụm nước ốc ngọt lịm cay ấm cả khoang miệng.',
-    searchKeyword: 'hải sản'
+    searchKeyword: 'hải sản',
+    mapsKeyword: 'ốc nhồi thịt'
   },
   {
     id: 'p14',
@@ -1480,7 +1613,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥦',
     comment: 'Đĩa rau xanh mát quệt chảo kho quẹt keo sền sệt mặn ngọt đậm đà.',
-    searchKeyword: 'rau củ luộc'
+    searchKeyword: 'rau củ luộc',
+    mapsKeyword: 'kho quẹt'
   },
   {
     id: 'p15',
@@ -1491,7 +1625,8 @@ export const DISHES = [
     emoji: '🥦',
     comment: 'Kho quẹt làm từ đậu nấm rim đường thốt nốt, quẹt hết đĩa rau vẫn thèm.',
     searchKeyword: 'rau củ luộc',
-    veggieImageGroup: 'gỏi và rau chay'
+    veggieImageGroup: 'gỏi và rau chay',
+    mapsKeyword: 'kho quẹt chay'
   },
   {
     id: 'p16',
@@ -1501,7 +1636,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥘',
     comment: 'Thịt dê thơm nức không chút mùi hôi, cay nồng ấm lòng những ngày mưa.',
-    searchKeyword: 'món nhậu'
+    searchKeyword: 'món nhậu',
+    mapsKeyword: 'dê xào'
   },
   {
     id: 'p17',
@@ -1511,7 +1647,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥓',
     comment: 'Xèo xèo trên vỉ nướng, cuốn xà lách chấm ssamjang cay nồng say đắm.',
-    searchKeyword: 'bò nướng'
+    searchKeyword: 'bò nướng',
+    mapsKeyword: 'thịt nướng'
   },
   {
     id: 'p18',
@@ -1521,7 +1658,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍖',
     comment: 'Hương khói thơm quyến rũ, cắn miếng thịt mọng nước thấm đẫm tiêu hạt.',
-    searchKeyword: 'bò nướng'
+    searchKeyword: 'bò nướng',
+    mapsKeyword: 'thịt nướng'
   },
 
   // ==========================================
@@ -1536,7 +1674,8 @@ export const DISHES = [
     emoji: '🫕',
     comment: 'Nồi nước dùng ngọt lịm từ bắp mỹ, củ cải, xua tan ngay cảm giác ngấy dầu mỡ.',
     searchKeyword: 'lẩu',
-    veggieImageGroup: 'lẩu chay'
+    veggieImageGroup: 'lẩu chay',
+    mapsKeyword: 'lẩu chay'
   },
   {
     id: 'hp02',
@@ -1547,7 +1686,8 @@ export const DISHES = [
     emoji: '🫕',
     comment: 'Chua cay sả tắc thơm nức, húp một muỗng là tỉnh táo cả buổi tối!',
     searchKeyword: 'lẩu',
-    veggieImageGroup: 'lẩu chay'
+    veggieImageGroup: 'lẩu chay',
+    mapsKeyword: 'lẩu Thái chay'
   },
   {
     id: 'hp03',
@@ -1557,7 +1697,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🫕',
     comment: 'Cá kèo béo ngậy nhúng nước lá giang chua dịu, ăn kèm rau đắng hết bài!',
-    searchKeyword: 'lẩu'
+    searchKeyword: 'lẩu',
+    mapsKeyword: 'lẩu cá kèo'
   },
   {
     id: 'hp04',
@@ -1567,7 +1708,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🫕',
     comment: 'Gạch cua vàng ươm thơm lừng giấm bỗng, nhúng bắp bò giòn sần sật.',
-    searchKeyword: 'lẩu'
+    searchKeyword: 'lẩu',
+    mapsKeyword: 'lẩu riêu cua'
   },
   {
     id: 'hp05',
@@ -1577,7 +1719,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🫕',
     comment: 'Hương mắm cá linh quyện rau đồng nội, ăn một lần là nhớ thương cả đời!',
-    searchKeyword: 'lẩu'
+    searchKeyword: 'lẩu',
+    mapsKeyword: 'lẩu mắm'
   },
   {
     id: 'hp06',
@@ -1587,7 +1730,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🫕',
     comment: 'Thịt dê mềm rục thơm thảo mộc, chấm chao đỏ béo ngậy ấm áp ngày se lạnh.',
-    searchKeyword: 'lẩu'
+    searchKeyword: 'lẩu',
+    mapsKeyword: 'lẩu dê'
   },
   {
     id: 'hp07',
@@ -1597,7 +1741,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🫕',
     comment: 'Nồi cháo sánh mịn ngọt thịt chim câu, nhúng thêm tía tô hành lá cực bổ!',
-    searchKeyword: 'cháo'
+    searchKeyword: 'cháo',
+    mapsKeyword: 'lẩu cháo chim'
   },
   {
     id: 'hp08',
@@ -1607,7 +1752,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🫕',
     comment: 'Một bên xèo xèo thịt nướng, một bên sôi sục nước lẩu, khỏi phải chọn!',
-    searchKeyword: 'lẩu'
+    searchKeyword: 'lẩu',
+    mapsKeyword: 'lẩu nướng'
   },
   {
     id: 'hp09',
@@ -1617,7 +1763,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🫕',
     comment: 'Kim chi chua cay đậm vị kết hợp mì Koreno dai giòn, chuẩn bài phim Hàn.',
-    searchKeyword: 'lẩu'
+    searchKeyword: 'lẩu',
+    mapsKeyword: 'lẩu kim chi'
   },
   {
     id: 'hp10',
@@ -1627,7 +1774,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🫕',
     comment: 'Đùi ếch xào măng trúc cay xè, thêm đĩa da ếch chiên giòn rụm lai rai hết sẩy.',
-    searchKeyword: 'lẩu'
+    searchKeyword: 'lẩu',
+    mapsKeyword: 'lẩu ếch'
   },
   {
     id: 'hp11',
@@ -1637,7 +1785,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🫕',
     comment: 'Vị chua thanh của sấu Hà Nội làm thịt vịt mềm ngọt, ăn kèm bún tươi siêu cuốn.',
-    searchKeyword: 'lẩu'
+    searchKeyword: 'lẩu',
+    mapsKeyword: 'lẩu vịt'
   },
   {
     id: 'hp12',
@@ -1647,7 +1796,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🫕',
     comment: 'Gà ta chiên sơ hầm ớt hiểm xanh nồng ấm, húp nước dùng thông mũi mát họng!',
-    searchKeyword: 'lẩu'
+    searchKeyword: 'lẩu',
+    mapsKeyword: 'lẩu gà'
   },
 
   // ==========================================
@@ -1661,7 +1811,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Thịt gà ta dai ngọt, da vàng ươm giòn sần sật, nước dùng thanh tao hết ý.',
-    searchKeyword: 'phở gà'
+    searchKeyword: 'phở gà',
+    mapsKeyword: 'phở gà'
   },
   {
     id: 'b24',
@@ -1671,7 +1822,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍲',
     comment: 'Tinh hoa ẩm thực phố cổ, đủ vị gà xé, giò lụa, nấm hương và chút mắm tôm dậy mùi.',
-    searchKeyword: 'bún mọc'
+    searchKeyword: 'bún mọc',
+    mapsKeyword: 'bún thang'
   },
   {
     id: 'b25',
@@ -1681,7 +1833,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥖',
     comment: 'Lòng đào béo ngậy chảy tràn trên lớp pate gan thơm lừng, ăn xong tràn đầy năng lượng!',
-    searchKeyword: 'bánh mì'
+    searchKeyword: 'bánh mì',
+    mapsKeyword: 'bánh mì'
   },
   {
     id: 'b26',
@@ -1691,7 +1844,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥖',
     comment: 'Thịt nướng than hoa cháy cạnh thơm phức, kẹp đồ chua giòn tan ăn sáng cực nhanh.',
-    searchKeyword: 'bánh mì'
+    searchKeyword: 'bánh mì',
+    mapsKeyword: 'bánh mì'
   },
   {
     id: 'b27',
@@ -1701,7 +1855,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍚',
     comment: 'Đậu xanh bùi béo quyện mỡ hành vàng ươm, thêm miếng chả mỡ là no tới trưa!',
-    searchKeyword: 'xôi'
+    searchKeyword: 'xôi',
+    mapsKeyword: 'xôi xéo'
   },
   {
     id: 'b28',
@@ -1711,7 +1866,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍚',
     comment: 'Hạt nếp dẻo thơm thấm đẫm nước sốt gà rim đậm đà, ăn một hộp là ghiền.',
-    searchKeyword: 'xôi'
+    searchKeyword: 'xôi',
+    mapsKeyword: 'xôi gà'
   },
   {
     id: 'b29',
@@ -1721,7 +1877,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Viên mọc nấm hương giòn dai, sườn non mềm rục trong nước dùng chua thanh.',
-    searchKeyword: 'bún mọc'
+    searchKeyword: 'bún mọc',
+    mapsKeyword: 'bún mọc'
   },
   {
     id: 'b30',
@@ -1731,7 +1888,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Cá rô chiên giòn rụm không xương, húp nước dùng ngọt thanh mùi thì là.',
-    searchKeyword: 'bún cá'
+    searchKeyword: 'bún cá',
+    mapsKeyword: 'bún cá'
   },
   {
     id: 'b31',
@@ -1741,7 +1899,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥣',
     comment: 'Cháo xay nhuyễn mịn màng, sườn sụn nhai sần sật, rắc thêm chút tiêu xay ấm bụng.',
-    searchKeyword: 'cháo'
+    searchKeyword: 'cháo',
+    mapsKeyword: 'cháo sườn'
   },
   {
     id: 'b32',
@@ -1751,7 +1910,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥣',
     comment: 'Dồi sụn béo ngậy, gan bùi tim giòn, ăn kèm quẩy nóng xua tan cơn buồn ngủ.',
-    searchKeyword: 'cháo'
+    searchKeyword: 'cháo',
+    mapsKeyword: 'cháo lòng'
   },
   {
     id: 'b33',
@@ -1761,7 +1921,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Lươn chiên giòn tan thơm lừng hành phi, nước dùng ninh xương lươn đậm đà.',
-    searchKeyword: 'miến'
+    searchKeyword: 'miến',
+    mapsKeyword: 'miến lươn'
   },
   {
     id: 'b34',
@@ -1771,7 +1932,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥟',
     comment: 'Bánh tráng mỏng tang mướt mịn, chấm nước mắm cà cuống ấm nóng chuẩn vị.',
-    searchKeyword: 'bánh cuốn'
+    searchKeyword: 'bánh cuốn',
+    mapsKeyword: 'bánh cuốn'
   },
   {
     id: 'b35',
@@ -1781,7 +1943,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Sợi hủ tiếu dai ngon, sườn mềm tơi kết hợp viên hoành thánh đầy đặn.',
-    searchKeyword: 'hủ tiếu'
+    searchKeyword: 'hủ tiếu',
+    mapsKeyword: 'hủ tiếu'
   },
   {
     id: 'b36',
@@ -1791,7 +1954,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍲',
     comment: 'Chả cá thu dai ngọt chiên vàng, nước dùng thanh ngọt cá biển ăn cực bon miệng.',
-    searchKeyword: 'bánh canh'
+    searchKeyword: 'bánh canh',
+    mapsKeyword: 'bánh canh'
   },
   {
     id: 'b37',
@@ -1801,7 +1965,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Sợi mì trứng vàng óng giòn sần sật, thêm lá hẹ thơm lừng đánh thức vị giác.',
-    searchKeyword: 'hủ tiếu'
+    searchKeyword: 'hủ tiếu',
+    mapsKeyword: 'mì vằn thắn'
   },
   {
     id: 'b38',
@@ -1811,7 +1976,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥟',
     comment: 'Nhỏ mà có võ, vỏ bánh xốp mềm ôm trọn nhân thịt trứng cút đậm đà.',
-    searchKeyword: 'bánh bao'
+    searchKeyword: 'bánh bao',
+    mapsKeyword: 'bánh bao'
   },
   {
     id: 'b39',
@@ -1821,7 +1987,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍙',
     comment: 'Bánh giò mềm mướt núng nính, thêm lát chả cốm dẻo thơm ăn sáng siêu hợp.',
-    searchKeyword: 'bánh bèo'
+    searchKeyword: 'bánh bèo',
+    mapsKeyword: 'bánh giò'
   },
   {
     id: 'b40',
@@ -1831,7 +1998,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Mùi mắm ruốc sả ớt quyện khoanh giò heo béo ngậy, nạp full pin cho ngày mới!',
-    searchKeyword: 'bún bò'
+    searchKeyword: 'bún bò',
+    mapsKeyword: 'bún bò Huế'
   },
 
   // ==========================================
@@ -1845,7 +2013,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥗',
     comment: 'Bánh tráng dẻo thấm sốt bò đen sa tế cay xè, thêm xoài xanh chua chua cực cuốn!',
-    searchKeyword: 'bánh tráng'
+    searchKeyword: 'bánh tráng',
+    mapsKeyword: 'bánh tráng trộn'
   },
   {
     id: 's20',
@@ -1855,7 +2024,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍢',
     comment: 'Bên ngoài giòn xù, bên trong dẻo dai thơm mùi tỏi tiêu, ăn vặt chiều hết sẩy.',
-    searchKeyword: 'đồ chiên'
+    searchKeyword: 'đồ chiên',
+    mapsKeyword: 'nem chua rán'
   },
   {
     id: 's21',
@@ -1865,7 +2035,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🌭',
     comment: 'Nóng hổi giòn vỏ sần sật, thơm nức mùi khói nhẹ, ăn một cây vẫn thấy thòm thèm.',
-    searchKeyword: 'đồ chiên'
+    searchKeyword: 'đồ chiên',
+    mapsKeyword: 'xúc xích nướng'
   },
   {
     id: 's22',
@@ -1875,7 +2046,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍡',
     comment: 'Đủ loại cá viên, bò viên, tôm viên đảo mắm tỏi thơm lừng cả con hẻm!',
-    searchKeyword: 'đồ chiên'
+    searchKeyword: 'đồ chiên',
+    mapsKeyword: 'cá viên chiên'
   },
   {
     id: 's23',
@@ -1885,7 +2057,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥖',
     comment: 'Ép dẹt giòn tan phết bơ sa tế mặn cay, phủ kín ruốc thịt và sốt mayonnaise.',
-    searchKeyword: 'bánh mì'
+    searchKeyword: 'bánh mì',
+    mapsKeyword: 'bánh mì nướng'
   },
   {
     id: 's24',
@@ -1895,7 +2068,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍗',
     comment: 'Chua cay mặn ngọt thấm tận xương, vừa gặm vừa cày phim thì còn gì bằng!',
-    searchKeyword: 'món nhậu'
+    searchKeyword: 'món nhậu',
+    mapsKeyword: 'chân gà'
   },
   {
     id: 's25',
@@ -1905,7 +2079,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥣',
     comment: 'Chồng chén xếp cao ngất, tôm cháy tơi xốp rưới nước mắm ngọt cay nhẹ.',
-    searchKeyword: 'bánh bèo'
+    searchKeyword: 'bánh bèo',
+    mapsKeyword: 'bánh bèo'
   },
   {
     id: 's26',
@@ -1915,7 +2090,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍗',
     comment: 'Thịt gà xé sợi đậm đà thơm lừng lá chanh, nhai rôm rốp chống buồn ngủ giờ chiều.',
-    searchKeyword: 'món nhậu'
+    searchKeyword: 'món nhậu',
+    mapsKeyword: 'khô gà'
   },
   {
     id: 's27',
@@ -1925,7 +2101,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🐚',
     comment: 'Giòn sần sật thịt ốc quyện giò sống mọc nhĩ, chấm mắm gừng cay ấm bụng.',
-    searchKeyword: 'hải sản'
+    searchKeyword: 'hải sản',
+    mapsKeyword: 'ốc nhồi thịt'
   },
   {
     id: 'p19',
@@ -1935,7 +2112,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥘',
     comment: 'Lòng giòn sần sật quyện dưa cải chua dịu, đĩa mồi bén cực kỳ tốn đồ uống!',
-    searchKeyword: 'món nhậu'
+    searchKeyword: 'món nhậu',
+    mapsKeyword: 'lòng xào dưa'
   },
   {
     id: 'p20',
@@ -1945,7 +2123,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥘',
     comment: 'Đùi ếch chắc thịt bọc lớp muối rang bùi mặn và sả chiên xù thơm nức mũi.',
-    searchKeyword: 'món nhậu'
+    searchKeyword: 'món nhậu',
+    mapsKeyword: 'ếch rang muối'
   },
   {
     id: 'p21',
@@ -1955,7 +2134,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥩',
     comment: 'Thịt bò tơ mềm ngọt thái mỏng cuốn rau rừng, chấm mắm nêm dứa bằm hết bài!',
-    searchKeyword: 'bò nướng'
+    searchKeyword: 'bò nướng',
+    mapsKeyword: 'bò tơ'
   },
 
   // ==========================================
@@ -1969,7 +2149,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍛',
     comment: 'Sườn non áo sốt cà chua giấm đường bóng bẩy, ăn kèm canh chua giải ngấy.',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm văn phòng'
   },
   {
     id: 'l34',
@@ -1979,7 +2160,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍗',
     comment: 'Cơm chiên đỏ hạt tơi, đùi gà da giòn rộp rộp ăn kèm xà lách dưa leo.',
-    searchKeyword: 'cơm gà'
+    searchKeyword: 'cơm gà',
+    mapsKeyword: 'cơm gà'
   },
   {
     id: 'l35',
@@ -1989,7 +2171,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍛',
     comment: 'Ba chỉ kho nước dừa mềm tan, chan nước kho mặn ngọt vào cơm trắng cực đưa cơm!',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm'
   },
   {
     id: 'l36',
@@ -1999,7 +2182,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍛',
     comment: 'Khúc cá thu chắc thịt thấm đẫm sốt cà đậm đà, ăn trưa vừa bổ vừa no lâu.',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm'
   },
   {
     id: 'l37',
@@ -2009,7 +2193,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥩',
     comment: 'Thịt bò thái vuông mềm ngọt xào ớt chuông hành tây thơm lừng mùi bơ tỏi.',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm'
   },
   {
     id: 'l38',
@@ -2019,7 +2204,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍚',
     comment: 'Dưa cải chua giòn quyện thịt bò xào tái và cơm rang tơi hạt nóng hổi.',
-    searchKeyword: 'cơm chiên'
+    searchKeyword: 'cơm chiên',
+    mapsKeyword: 'cơm rang'
   },
   {
     id: 'l39',
@@ -2029,7 +2215,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍲',
     comment: 'Cơm cháy giòn đáy niêu ăn kèm cá bống kho tiêu cay mặn chuẩn cơm nhà!',
-    searchKeyword: 'cơm niêu'
+    searchKeyword: 'cơm niêu',
+    mapsKeyword: 'cơm niêu'
   },
   {
     id: 'l40',
@@ -2039,7 +2226,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Chả viên thơm mùi hành khô, thịt ba chỉ cháy cạnh chấm nước mắm đu đủ giòn.',
-    searchKeyword: 'bún chả'
+    searchKeyword: 'bún chả',
+    mapsKeyword: 'bún chả'
   },
   {
     id: 'l41',
@@ -2049,7 +2237,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Đầy ắp thịt nướng, chả giò rế giòn rụm chan nước mắm chua ngọt mát ruột.',
-    searchKeyword: 'bún chả'
+    searchKeyword: 'bún chả',
+    mapsKeyword: 'bún thịt nướng'
   },
   {
     id: 'l42',
@@ -2059,7 +2248,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Miếng cá rán giòn rụm chấm mắm tỏi ớt, húp thêm bát nước dùng chua dịu.',
-    searchKeyword: 'bún cá'
+    searchKeyword: 'bún cá',
+    mapsKeyword: 'bún cá'
   },
   {
     id: 'l43',
@@ -2069,7 +2259,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Sợi mì dai quyện sốt dầu hào, xá xíu mềm ngọt và lòng đào béo ngậy.',
-    searchKeyword: 'mì xào'
+    searchKeyword: 'mì xào',
+    mapsKeyword: 'mì trộn'
   },
   {
     id: 'l44',
@@ -2079,7 +2270,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🌯',
     comment: 'Cuốn bánh phở mềm mát gói thịt bò thơm mùi tỏi, chấm mắm chua ngọt siêu bon.',
-    searchKeyword: 'bánh cuốn'
+    searchKeyword: 'bánh cuốn',
+    mapsKeyword: 'phở cuốn'
   },
   {
     id: 'l45',
@@ -2089,7 +2281,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍲',
     comment: 'Sợi bánh đa đỏ dai mềm cùng gạch cua, bề bề tươi ngọt và chả lá lốt thơm phức.',
-    searchKeyword: 'bún riêu'
+    searchKeyword: 'bún riêu',
+    mapsKeyword: 'bánh đa cua'
   },
   {
     id: 'l46',
@@ -2099,7 +2292,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍛',
     comment: 'Combo full topping cho buổi trưa đói meo, chan thêm muỗng mỡ hành là hết sẩy.',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm tấm'
   },
   {
     id: 'l47',
@@ -2109,7 +2303,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍝',
     comment: 'Đổi gió kiểu Âu trưa nay với sốt Bolognese đậm vị thịt bò và phô mai kéo sợi.',
-    searchKeyword: 'mì xào'
+    searchKeyword: 'mì xào',
+    mapsKeyword: 'mì Ý'
   },
   {
     id: 'l48',
@@ -2119,7 +2314,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Mắm nêm pha thơm ớt tỏi dậy mùi quyến rũ, trộn đều cùng ba chỉ luộc mít non.',
-    searchKeyword: 'bún chả'
+    searchKeyword: 'bún chả',
+    mapsKeyword: 'bún mắm nêm'
   },
   {
     id: 'l49',
@@ -2129,7 +2325,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍗',
     comment: 'Cơm nấu nước luộc gà béo thơm, gà ta mềm mọng chấm sốt gừng hành đặc trưng.',
-    searchKeyword: 'cơm gà'
+    searchKeyword: 'cơm gà',
+    mapsKeyword: 'cơm gà'
   },
   {
     id: 'l50',
@@ -2139,7 +2336,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍛',
     comment: 'Đậm đà vị mật ong nướng thơm phức, thêm bát canh bí đỏ ngọt thanh mát ruột.',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm sườn'
   },
   {
     id: 'l51',
@@ -2149,7 +2347,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍲',
     comment: 'Chân giò thui vàng hầm riềng mẻ sánh quyện, ăn kèm bún lá thơm lừng ngày mưa.',
-    searchKeyword: 'bún bò'
+    searchKeyword: 'bún bò',
+    mapsKeyword: 'bún giả cầy'
   },
   {
     id: 'l52',
@@ -2159,7 +2358,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍚',
     comment: 'Đủ màu đậu Hà Lan, cà rốt, lạp xưởng ngọt mặn và tôm tươi săn giòn.',
-    searchKeyword: 'cơm chiên'
+    searchKeyword: 'cơm chiên',
+    mapsKeyword: 'cơm chiên'
   },
   {
     id: 'l53',
@@ -2169,7 +2369,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Miến dong dai giòn trộn thịt cua bể ngọt lịm, không hề bị ngấy buổi trưa.',
-    searchKeyword: 'miến'
+    searchKeyword: 'miến',
+    mapsKeyword: 'miến trộn'
   },
   {
     id: 'l54',
@@ -2179,7 +2380,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍛',
     comment: 'Ba chỉ rang sém cạnh mặn ngọt, gắp cùng rau muống xào tỏi xanh mướt cực đưa cơm.',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm'
   },
   {
     id: 'l55',
@@ -2189,7 +2391,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🦑',
     comment: 'Mực ống tươi giòn ôm trọn nhân thịt nấm mộc nhĩ, rưới sốt cà lên cơm nóng.',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm'
   },
   {
     id: 'l56',
@@ -2199,7 +2402,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Bát bún riêu full topping chua thanh giấm bỗng, ăn trưa mát mẻ sảng khoái.',
-    searchKeyword: 'bún riêu'
+    searchKeyword: 'bún riêu',
+    mapsKeyword: 'bún riêu'
   },
   {
     id: 'l57',
@@ -2209,7 +2413,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍲',
     comment: 'Trộn đều cơm nóng, thịt bò xào, kim chi và tương ớt Gochujang cay ngọt.',
-    searchKeyword: 'cơm chiên'
+    searchKeyword: 'cơm chiên',
+    mapsKeyword: 'cơm trộn'
   },
   {
     id: 'l58',
@@ -2219,7 +2424,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍳',
     comment: 'Chảo gang sôi xèo xèo đầy ắp topping, xé bánh mì chấm sốt no căng cả chiều!',
-    searchKeyword: 'bánh mì'
+    searchKeyword: 'bánh mì',
+    mapsKeyword: 'bánh mì chảo'
   },
 
   // ==========================================
@@ -2233,7 +2439,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍛',
     comment: 'Cá chiên giòn rụm chấm nước mắm xoài bằm chua ngọt, cả nhà ăn sạch nồi cơm!',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm gia đình'
   },
   {
     id: 'dn28',
@@ -2243,7 +2450,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍖',
     comment: 'Sườn mềm rục thấm gia vị mặn ngọt hài hòa, bữa tối giản dị mà ấm áp.',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm'
   },
   {
     id: 'dn29',
@@ -2253,7 +2461,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥩',
     comment: 'Hoa thiên lý giòn ngọt quyện thịt bò mềm thơm mùi tỏi, nhẹ bụng buổi tối.',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm'
   },
   {
     id: 'dn30',
@@ -2263,7 +2472,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🦐',
     comment: 'Tôm chắc thịt vỏ giòn tan phủ lớp vụn tỏi ớt mặn mà thơm nức cả bàn ăn.',
-    searchKeyword: 'hải sản'
+    searchKeyword: 'hải sản',
+    mapsKeyword: 'hải sản'
   },
   {
     id: 'dn31',
@@ -2273,7 +2483,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍗',
     comment: 'Da gà bóng bẩy ngọt dịu mật ong, xé ăn cùng xôi chiên phồng dẻo giòn hết ý!',
-    searchKeyword: 'xôi'
+    searchKeyword: 'xôi',
+    mapsKeyword: 'gà nướng'
   },
   {
     id: 'dn32',
@@ -2283,7 +2494,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍗',
     comment: 'Da vịt giòn rụm màu cánh gián, thịt thơm nức mùi lá mắc mật chấm xì dầu ớt.',
-    searchKeyword: 'gà nướng'
+    searchKeyword: 'gà nướng',
+    mapsKeyword: 'vịt quay'
   },
   {
     id: 'dn33',
@@ -2293,7 +2505,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🦑',
     comment: 'Mực tươi rói giữ nguyên độ giòn ngọt tự nhiên, thơm thoang thoảng gừng sả.',
-    searchKeyword: 'hải sản'
+    searchKeyword: 'hải sản',
+    mapsKeyword: 'hải sản'
   },
   {
     id: 'dn34',
@@ -2303,7 +2516,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥩',
     comment: 'Chảo bơ sôi lăn tăn nhúng thịt bò mềm tan, chan sốt me chua ngọt chấm bánh mì!',
-    searchKeyword: 'bánh mì'
+    searchKeyword: 'bánh mì',
+    mapsKeyword: 'bò nhúng me'
   },
   {
     id: 'dn35',
@@ -2313,7 +2527,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍚',
     comment: 'Hạt cơm tơi ráo dậy mùi cá mặn đặc trưng, ăn một muỗng là muốn ăn hết đĩa.',
-    searchKeyword: 'cơm chiên'
+    searchKeyword: 'cơm chiên',
+    mapsKeyword: 'cơm chiên'
   },
   {
     id: 'dn36',
@@ -2323,7 +2538,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Sợi miến tơi mềm không dính bết, đậm vị ngọt của thịt cua bể tươi ngon.',
-    searchKeyword: 'miến'
+    searchKeyword: 'miến',
+    mapsKeyword: 'miến xào'
   },
   {
     id: 'dn37',
@@ -2333,7 +2549,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍲',
     comment: 'Cá lăng ướp riềng mẻ rán vàng trên chảo nóng ngập hành lá thì là thơm phức!',
-    searchKeyword: 'bún cá'
+    searchKeyword: 'bún cá',
+    mapsKeyword: 'chả cá'
   },
   {
     id: 'dn38',
@@ -2343,7 +2560,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Hủ tiếu áp chảo sém cạnh thơm mùi khói chảo, hải sản tươi giòn sần sật.',
-    searchKeyword: 'hủ tiếu'
+    searchKeyword: 'hủ tiếu',
+    mapsKeyword: 'hủ tiếu xào'
   },
   {
     id: 'dn39',
@@ -2353,7 +2571,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍱',
     comment: 'Mẹt bún đậu chiều tối đầy đặn thịt chân giò, nem rán, đậu mơ chiên giòn nóng hổi.',
-    searchKeyword: 'bún đậu'
+    searchKeyword: 'bún đậu',
+    mapsKeyword: 'bún đậu'
   },
   {
     id: 'dn40',
@@ -2363,7 +2582,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍝',
     comment: 'Nui dai mềm xào sốt cà đậm đà cùng thịt bò mềm ngọt, món khoái khẩu buổi tối.',
-    searchKeyword: 'mì xào'
+    searchKeyword: 'mì xào',
+    mapsKeyword: 'nui xào bò'
   },
   {
     id: 'dn41',
@@ -2373,7 +2593,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍲',
     comment: 'Nồi cá kho sánh kẹo màu cánh gián, ăn với cơm nóng và rau luộc thì hao cơm vô đối.',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm'
   },
   {
     id: 'dn42',
@@ -2383,7 +2604,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🌮',
     comment: 'Vỏ bánh mỏng giòn tan ôm tôm đất tươi ngọt, cuốn bánh tráng chấm mắm nêm.',
-    searchKeyword: 'bánh xèo'
+    searchKeyword: 'bánh xèo',
+    mapsKeyword: 'bánh xèo'
   },
   {
     id: 'dn43',
@@ -2393,7 +2615,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥣',
     comment: 'Thố thịt ếch kho hắc xì dầu cay thơm nghi ngút khói, chan vào cháo trắng lá dứa!',
-    searchKeyword: 'cháo'
+    searchKeyword: 'cháo',
+    mapsKeyword: 'cháo ếch'
   },
   {
     id: 'dn44',
@@ -2403,7 +2626,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥩',
     comment: 'Thịt bò áp chảo chín vừa giữ trọn nước ngọt, bữa tối sang xịn mịn tự thưởng bản thân.',
-    searchKeyword: 'bò nướng'
+    searchKeyword: 'bò nướng',
+    mapsKeyword: 'bít tết'
   },
 
   // ==========================================
@@ -2417,7 +2641,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍙',
     comment: 'Lá khúc thơm nồng bọc nhân đậu xanh thịt ba chỉ béo ngậy, sáng ăn một nắm là ấm bụng!',
-    searchKeyword: 'xôi'
+    searchKeyword: 'xôi',
+    mapsKeyword: 'xôi khúc'
   },
   {
     id: 'b42',
@@ -2427,7 +2652,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥖',
     comment: 'Ổ bánh mì nóng giòn kẹp chả cá chiên thơm phức, rẻ bất ngờ mà ngon khó cưỡng.',
-    searchKeyword: 'bánh mì'
+    searchKeyword: 'bánh mì',
+    mapsKeyword: 'bánh mì'
   },
   {
     id: 'b43',
@@ -2437,7 +2663,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Đầy ắp cá chiên giòn, chả cá thu và dọc mùng, thêm thìa chí chương cay xè!',
-    searchKeyword: 'bún cá'
+    searchKeyword: 'bún cá',
+    mapsKeyword: 'bún cá'
   },
   {
     id: 'b44',
@@ -2447,7 +2674,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🥣',
     comment: 'Bánh đúc dẻo quánh chan nước mắm ngọt ấm nóng, ăn sáng ngày se lạnh chuẩn bài.',
-    searchKeyword: 'bánh bèo'
+    searchKeyword: 'bánh bèo',
+    mapsKeyword: 'bánh đúc nóng'
   },
   {
     id: 'b45',
@@ -2457,7 +2685,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍚',
     comment: 'Lạp xưởng ngọt mặn quyện lòng đào tan chảy trên nền xôi trắng dẻo thơm.',
-    searchKeyword: 'xôi'
+    searchKeyword: 'xôi',
+    mapsKeyword: 'xôi'
   },
   {
     id: 'l59',
@@ -2467,7 +2696,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍚',
     comment: 'Nhanh gọn lẹ mà vẫn chắc bụng, hạt cơm vàng ươm thơm mùi hành lá phi.',
-    searchKeyword: 'cơm chiên'
+    searchKeyword: 'cơm chiên',
+    mapsKeyword: 'cơm chiên'
   },
   {
     id: 'l60',
@@ -2477,7 +2707,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍲',
     comment: 'Nước dùng sệt sánh ngọt thịt cua, thêm khoanh giò heo béo ngậy ăn trưa siêu đã.',
-    searchKeyword: 'bánh canh'
+    searchKeyword: 'bánh canh',
+    mapsKeyword: 'bánh canh cua'
   },
   {
     id: 'l61',
@@ -2487,7 +2718,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍛',
     comment: 'Cá nục kho rục xương ngọt thanh vị mía, gắp miếng cá là trôi veo 2 bát cơm.',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm'
   },
   {
     id: 'l62',
@@ -2497,7 +2729,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Sợi mì chiên giòn rụm chan sốt sệt tôm mực nóng hổi, ăn đến đâu giòn tan đến đó.',
-    searchKeyword: 'mì xào'
+    searchKeyword: 'mì xào',
+    mapsKeyword: 'mì xào'
   },
   {
     id: 'l63',
@@ -2507,7 +2740,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍗',
     comment: 'Gà ta xé trộn muối tiêu chanh rau răm thơm nức, ăn kèm cơm nghệ vàng ươm.',
-    searchKeyword: 'cơm gà'
+    searchKeyword: 'cơm gà',
+    mapsKeyword: 'cơm gà'
   },
   {
     id: 'l64',
@@ -2517,7 +2751,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Viên mọc giòn sần sật, nước dùng xương ninh thanh ngọt nhẹ nhàng buổi trưa.',
-    searchKeyword: 'bún mọc'
+    searchKeyword: 'bún mọc',
+    mapsKeyword: 'bún mọc'
   },
   {
     id: 'l65',
@@ -2527,7 +2762,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍳',
     comment: 'Món quốc dân cứu đói cuối tháng, đơn giản mà lúc nào cũng ngon khó tả!',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm'
   },
   {
     id: 'l66',
@@ -2537,7 +2773,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Sợi hủ tiếu dẻo dai trộn sốt tương đen béo ngọt, kèm chén súp xương ngọt lịm.',
-    searchKeyword: 'hủ tiếu'
+    searchKeyword: 'hủ tiếu',
+    mapsKeyword: 'hủ tiếu khô'
   },
   {
     id: 'dn45',
@@ -2547,7 +2784,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍛',
     comment: 'Thịt ba chỉ kho tiêu cay nồng thơm phức, ăn kèm rau củ luộc xanh mướt.',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm'
   },
   {
     id: 'dn46',
@@ -2557,7 +2795,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍗',
     comment: 'Gà ta săn chắc thấm đẫm vị gừng cay ấm và nước mắm mặn mà cực hao cơm.',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm'
   },
   {
     id: 'dn47',
@@ -2567,7 +2806,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🦐',
     comment: 'Món mặn kinh điển của mâm cơm Việt, tôm giòn vỏ quyện thịt ba chỉ béo thơm.',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm'
   },
   {
     id: 'dn48',
@@ -2577,7 +2817,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍜',
     comment: 'Thịt bò xào sả thơm nức trộn cùng bún tươi, rau sống và nước mắm chua ngọt.',
-    searchKeyword: 'bún bò'
+    searchKeyword: 'bún bò',
+    mapsKeyword: 'bún bò xào'
   },
   {
     id: 'dn49',
@@ -2587,7 +2828,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍛',
     comment: 'Ngoài giòn trong mềm, áo lớp mắm tỏi ớt óng ánh thơm lừng cả gian bếp.',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm'
   },
   {
     id: 'dn50',
@@ -2597,7 +2839,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍲',
     comment: 'Vị chua thanh của me, ngọt của cá đồng và hương rau om ngò gai đúng điệu miền Tây.',
-    searchKeyword: 'cơm'
+    searchKeyword: 'cơm',
+    mapsKeyword: 'cơm'
   },
   {
     id: 's28',
@@ -2607,7 +2850,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍕',
     comment: 'Pizza Việt Nam giòn rụm thơm nức mùi hành phi, khô bò và sốt mayonnaise.',
-    searchKeyword: 'bánh tráng'
+    searchKeyword: 'bánh tráng',
+    mapsKeyword: 'bánh tráng nướng'
   },
   {
     id: 'p22',
@@ -2617,7 +2861,8 @@ export const DISHES = [
     vegetarian: false,
     emoji: '🍗',
     comment: 'Cánh gà chiên giòn áo sốt mắm tỏi ớt keo dính tay, mồi bén số một bàn nhậu!',
-    searchKeyword: 'gà nướng'
+    searchKeyword: 'gà nướng',
+    mapsKeyword: 'gà chiên mắm'
   }
 ];
 
